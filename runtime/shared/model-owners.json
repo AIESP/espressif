@@ -1,0 +1,9 @@
+{
+  "espressif-esp-mosaico": [
+    {
+      "brand": "espressif",
+      "role": "controllers",
+      "id": "espressif-esp-mosaico"
+    }
+  ]
+}

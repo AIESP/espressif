@@ -1,0 +1,64 @@
+{
+  "id": "espressif-esp-mosaico",
+  "name": "Espressif ESP-Mosaico · V1.2",
+  "sku": "ESP-Mosaico",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "espressif-esp-mosaico"
+  ],
+  "knowledgeUrl": "./knowledge/espressif-esp-mosaico.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "mosaico",
+    "flashMb": 16,
+    "psramMb": 16,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "title": "Espressif ESP-Mosaico Core Unit · official Hardware Hub",
+      "url": "https://mosaico.ai/en/hardware/bzWKymkXPu95",
+      "checkedAt": "2026-11-15"
+    },
+    {
+      "title": "官方外壳与按键 3MF · MakerWorld Exclusive License",
+      "url": "https://mosaico.ai/api/v1/files/attachments/1/9734120a8783.3mf",
+      "checkedAt": "2026-11-15"
+    },
+    {
+      "title": "Espressif ESP-Mosaico CoreBoard V1.2 hardware guide",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/en/esp-mosaico/user_guide.rst",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "title": "H0216F002AMT004-1 V1 display specification",
+      "url": "https://dl.espressif.com/AE/H0216F002AMT004-1%20V1%E8%A7%84%E6%A0%BC%E4%B9%A62.16%E5%AF%B8%20480X480%20QSPI%20MIPI%20%20AMOLED.pdf",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "title": "Official recovery firmware update page",
+      "url": "https://mosaico.espressif.com/firmware-update/",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "title": "Official ESP-Mosaico FAQ",
+      "url": "https://mosaico.ai/en/faq",
+      "checkedAt": "2026-11-14"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/espressif-esp-mosaico/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "sourceKind": "manufacturer-cad"
+  },
+  "defaultFirmwareId": "espressif-esp-mosaico-vibe-recovery"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "espressif-sources",
+  "files": [],
+  "dependencies": [],
+  "metadataFiles": [
+    {
+      "path": "README.md",
+      "sha256": "cd52eac655aa11be39455fee9f0591c492f22ddbe07693cadbb6a5c4c0a4782d",
+      "bytes": 687
+    },
+    {
+      "path": "accessories/README.md",
+      "sha256": "b553fe013be34a3020a29897f9887fd915dce487c83ffa54c560cae2a5ded2ae",
+      "bytes": 192
+    },
+    {
+      "path": "controllers/README.md",
+      "sha256": "dd8479b2a611d5d1dcdb005b1d35dbf1da271a03512abde2821599d124b5a055",
+      "bytes": 192
+    },
+    {
+      "path": "controllers/espressif-esp-mosaico/index.json",
+      "sha256": "2c9693e94ad68c036177aa0a14cca745904bcbb6dfdaf65d7ab69c39cd50b52b",
+      "bytes": 1997
+    },
+    {
+      "path": "shared/model-owners.json",
+      "sha256": "310e1675c6234dccc2483feb9d15fba65e7839064392703e31ea8f89f779adc6",
+      "bytes": 142
+    }
+  ]
+}

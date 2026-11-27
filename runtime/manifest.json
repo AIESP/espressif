@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "espressif-runtime",
+  "files": [
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/LICENSE-Model.txt",
+      "sha256": "f3f51087f71179c0037575adbf65b44338f579b767994676d7b92411b1afa9a1",
+      "bytes": 627,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/LICENSE-Model.txt"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/geometry.bin",
+      "sha256": "6b4a9c8d9f1256b20ea684cd3d6991ac2c1ec8af446e0bba85f37a9fbcbcebfb",
+      "bytes": 1723680,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "objects/6b/6b4a9c8d9f1256b20ea684cd3d6991ac2c1ec8af446e0bba85f37a9fbcbcebfb.bin"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/model.json",
+      "sha256": "ab765fac8b59ae66fe7c9a4727c73fc07ad44a47f38441bf4e17c9fc53c9b6df",
+      "bytes": 34483,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/model.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/rear-brand.svg",
+      "sha256": "d1c3aa26623874bc14ffb773631c3d8a60e922b1df9deefc2fefec90b9e9c1ce",
+      "bytes": 354,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/rear-brand.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/rear-pad-labels.svg",
+      "sha256": "4915aa99fdab03a7f37680447c9fe4ef21921891d7d71212067a25093994e2ee",
+      "bytes": 201,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/rear-pad-labels.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/source-manifest.json",
+      "sha256": "e49c0bd5eac82c8408fbd4f3ad1e4818ee29bcb6d2d55d01b0e92141516946df",
+      "bytes": 2186,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/source-manifest.json"
+      }
+    },
+    {
+      "path": "web/platform/knowledge/espressif-esp-mosaico.json",
+      "sha256": "92f66e57a328d78ea90ae74ac01e32a3657bb9cd67bc69050eefd7d8cd8b4f13",
+      "bytes": 30941,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "knowledge/espressif-esp-mosaico.json"
+      }
+    }
+  ],
+  "dependencies": [],
+  "metadataFiles": [
+    {
+      "path": "README.md",
+      "sha256": "50d36307911941179a0ea19e989bf87395b84be0843a5331c385473400bbccf9",
+      "bytes": 687
+    },
+    {
+      "path": "accessories/README.md",
+      "sha256": "b553fe013be34a3020a29897f9887fd915dce487c83ffa54c560cae2a5ded2ae",
+      "bytes": 192
+    },
+    {
+      "path": "controllers/README.md",
+      "sha256": "dd8479b2a611d5d1dcdb005b1d35dbf1da271a03512abde2821599d124b5a055",
+      "bytes": 192
+    },
+    {
+      "path": "controllers/espressif-esp-mosaico/index.json",
+      "sha256": "2c9693e94ad68c036177aa0a14cca745904bcbb6dfdaf65d7ab69c39cd50b52b",
+      "bytes": 1997
+    },
+    {
+      "path": "shared/model-owners.json",
+      "sha256": "310e1675c6234dccc2483feb9d15fba65e7839064392703e31ea8f89f779adc6",
+      "bytes": 142
+    }
+  ]
+}

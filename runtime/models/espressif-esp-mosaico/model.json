@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": "1",
+  "id": "espressif-esp-mosaico",
+  "unit": "mm",
+  "binary": "geometry.bin",
+  "strideFloats": 6,
+  "parts": [
+    {
+      "name": "shell",
+      "color": "#CBC6B8",
+      "role": "shell",
+      "byteOffset": 0,
+      "vertexCount": 59748,
+      "boundsMm": [
+        [
+          -22.4480019,
+          -22.4480019,
+          -5.55003023
+        ],
+        [
+          22.4500008,
+          22.4500008,
+          5.54997015
+        ]
+      ],
+      "basis": "manufacturer-cad",
+      "sourceIds": [
+        "official-enclosure-3mf",
+        "official-assembly-guide"
+      ],
+      "sourceObjectId": 2,
+      "sourceMeshId": "1",
+      "assemblyGroup": "shell"
+    },
+    {
+      "name": "button-boot",
+      "color": "#CBC6B8",
+      "role": "button",
+      "byteOffset": 1433952,
+      "vertexCount": 4155,
+      "boundsMm": [
+        [
+          -14.833437465435791,
+          -22.450000762939453,
+          -4.450000290734863
+        ],
+        [
+          -3.671930785435791,
+          -19.950000762939453,
+          0.8499999092651365
+        ]
+      ],
+      "basis": "manufacturer-cad",
+      "sourceIds": [
+        "official-enclosure-3mf",
+        "official-assembly-guide"
+      ],
+      "sourceObjectId": 4,
+      "sourceMeshId": "3",
+      "assemblyGroup": "official-white-dual-button",
+      "controlId": "boot"
+    },
+    {
+      "name": "button-power",
+      "color": "#CBC6B8",
+      "role": "button",
+      "byteOffset": 1533672,
+      "vertexCount": 4659,
+      "boundsMm": [
+        [
+          3.668069364564209,
+          -22.450000762939453,
+          -4.450000290734863
+        ],
+        [
+          14.83245613456421,
+          -19.950000762939453,
+          0.8499999092651365
+        ]
+      ],
+      "basis": "manufacturer-cad",
+      "sourceIds": [
+        "official-enclosure-3mf",
+        "official-assembly-guide"
+      ],
+      "sourceObjectId": 4,
+      "sourceMeshId": "3",
+      "assemblyGroup": "official-white-dual-button"
+    },
+    {
+      "name": "button-link",
+      "color": "#CBC6B8",
+      "role": "button",
+      "byteOffset": 1645488,
+      "vertexCount": 114,
+      "boundsMm": [
+        [
+          -13.333437465435791,
+          -20.749999999939455,
+          -4.450000290734863
+        ],
+        [
+          13.33245613456421,
+          -19.950000762939453,
+          -3.0207114207348633
+        ]
+      ],
+      "basis": "manufacturer-cad",
+      "sourceIds": [
+        "official-enclosure-3mf",
+        "official-assembly-guide"
+      ],
+      "sourceObjectId": 4,
+      "sourceMeshId": "3",
+      "assemblyGroup": "official-white-dual-button"
+    },
+    {
+      "name": "button-ai",
+      "color": "#FF671F",
+      "role": "button",
+      "byteOffset": 1648224,
+      "vertexCount": 2520,
+      "boundsMm": [
+        [
+          10.0053343818042,
+          20.250000001469726,
+          -3.4044643620401
+        ],
+        [
+          16.8507504418042,
+          22.450000761469727,
+          3.3974002579599
+        ]
+      ],
+      "basis": "manufacturer-cad",
+      "sourceIds": [
+        "official-enclosure-3mf",
+        "official-assembly-guide"
+      ],
+      "sourceObjectId": 6,
+      "sourceMeshId": "5",
+      "assemblyGroup": "button-ai",
+      "controlId": "ai"
+    },
+    {
+      "name": "front-cover",
+      "color": "#101315",
+      "role": "glass",
+      "byteOffset": 1708704,
+      "vertexCount": 624,
+      "boundsMm": [
+        [
+          -21.65,
+          -21.65,
+          5.55
+        ],
+        [
+          21.65,
+          21.65,
+          6.25
+        ]
+      ],
+      "basis": "manufacturer-datasheet-and-estimated-placement",
+      "sourceIds": [
+        "display",
+        "front"
+      ],
+      "notes": "43.3mm square and 0.7mm cover thickness from H0216F002AMT004-1; corner radius and seated Z are estimates."
+    }
+  ],
+  "derivedParts": [
+    {
+      "id": "pcb-main",
+      "kind": "pcb-placeholder",
+      "geometry": {
+        "sizeMm": [
+          40,
+          40,
+          1
+        ],
+        "centerMm": [
+          0,
+          0,
+          2.1
+        ],
+        "labelSizeMm": [
+          28,
+          7
+        ],
+        "labelSide": "both"
+      },
+      "color": "#53655d",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "label": "UNKNOWN",
+      "notes": "Estimated board-space placeholder. No trace, component, thickness or board-edge CAD claimed. Base rear appearance is photo-derived, not a manufacturer back cover."
+    },
+    {
+      "id": "pcb-base",
+      "kind": "pcb-placeholder",
+      "geometry": {
+        "sizeMm": [
+          42.2,
+          42.2,
+          1
+        ],
+        "centerMm": [
+          0,
+          0,
+          -4.9
+        ],
+        "labelSizeMm": [
+          28,
+          7
+        ],
+        "labelSide": "front"
+      },
+      "color": "#222726",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "label": "UNKNOWN",
+      "notes": "Estimated board-space placeholder. No trace, component, thickness or board-edge CAD claimed. Base rear appearance is photo-derived, not a manufacturer back cover."
+    },
+    {
+      "id": "usb-c",
+      "kind": "connector-visual",
+      "geometry": {
+        "centerMm": [
+          0,
+          -21.95,
+          -1.8
+        ],
+        "rotation": [
+          1.5707963267948966,
+          0,
+          0
+        ]
+      },
+      "color": "#333a39",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "connectorType": "USB-C",
+      "allowConnections": false,
+      "connectionStatus": "visual-only-unverified",
+      "notes": "Generic visual mouth seated inside the original CAD USB opening; connector type and insertion depth are not manufacturer CAD."
+    },
+    {
+      "id": "rear-screw--17--17",
+      "kind": "cylinder",
+      "geometry": {
+        "centerMm": [
+          -17,
+          -17,
+          -5.58
+        ],
+        "radiusMm": 1.25,
+        "depthMm": 0.35
+      },
+      "color": "#171d1e",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.4
+      },
+      "notes": "Four visible dark screw heads; exact fastener standard and hidden shank unknown."
+    },
+    {
+      "id": "rear-screw--17-17",
+      "kind": "cylinder",
+      "geometry": {
+        "centerMm": [
+          -17,
+          17,
+          -5.58
+        ],
+        "radiusMm": 1.25,
+        "depthMm": 0.35
+      },
+      "color": "#171d1e",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.4
+      },
+      "notes": "Four visible dark screw heads; exact fastener standard and hidden shank unknown."
+    },
+    {
+      "id": "rear-screw-17--17",
+      "kind": "cylinder",
+      "geometry": {
+        "centerMm": [
+          17,
+          -17,
+          -5.58
+        ],
+        "radiusMm": 1.25,
+        "depthMm": 0.35
+      },
+      "color": "#171d1e",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.4
+      },
+      "notes": "Four visible dark screw heads; exact fastener standard and hidden shank unknown."
+    },
+    {
+      "id": "rear-screw-17-17",
+      "kind": "cylinder",
+      "geometry": {
+        "centerMm": [
+          17,
+          17,
+          -5.58
+        ],
+        "radiusMm": 1.25,
+        "depthMm": 0.35
+      },
+      "color": "#171d1e",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.4
+      },
+      "notes": "Four visible dark screw heads; exact fastener standard and hidden shank unknown."
+    },
+    {
+      "id": "rear-pad-0",
+      "kind": "box",
+      "geometry": {
+        "sizeMm": [
+          2.1,
+          2.8,
+          0.08
+        ],
+        "centerMm": [
+          -7.62,
+          -12,
+          -5.44
+        ]
+      },
+      "color": "#c5a65b",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.45
+      },
+      "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+    },
+    {
+      "id": "rear-pad-1",
+      "kind": "box",
+      "geometry": {
+        "sizeMm": [
+          2.1,
+          2.8,
+          0.08
+        ],
+        "centerMm": [
+          -5.08,
+          -12,
+          -5.44
+        ]
+      },
+      "color": "#c5a65b",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.45
+      },
+      "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+    },
+    {
+      "id": "rear-pad-2",
+      "kind": "box",
+      "geometry": {
+        "sizeMm": [
+          2.1,
+          2.8,
+          0.08
+        ],
+        "centerMm": [
+          -2.54,
+          -12,
+          -5.44
+        ]
+      },
+      "color": "#c5a65b",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.45
+      },
+      "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+    },
+    {
+      "id": "rear-pad-3",
+      "kind": "box",
+      "geometry": {
+        "sizeMm": [
+          2.1,
+          2.8,
+          0.08
+        ],
+        "centerMm": [
+          0.0,
+          -12,
+          -5.44
+        ]
+      },
+      "color": "#c5a65b",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.45
+      },
+      "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+    },
+    {
+      "id": "rear-pad-4",
+      "kind": "box",
+      "geometry": {
+        "sizeMm": [
+          2.1,
+          2.8,
+          0.08
+        ],
+        "centerMm": [
+          2.54,
+          -12,
+          -5.44
+        ]
+      },
+      "color": "#c5a65b",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.45
+      },
+      "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+    },
+    {
+      "id": "rear-pad-5",
+      "kind": "box",
+      "geometry": {
+        "sizeMm": [
+          2.1,
+          2.8,
+          0.08
+        ],
+        "centerMm": [
+          5.08,
+          -12,
+          -5.44
+        ]
+      },
+      "color": "#c5a65b",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.45
+      },
+      "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+    },
+    {
+      "id": "rear-pad-6",
+      "kind": "box",
+      "geometry": {
+        "sizeMm": [
+          2.1,
+          2.8,
+          0.08
+        ],
+        "centerMm": [
+          7.62,
+          -12,
+          -5.44
+        ]
+      },
+      "color": "#c5a65b",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "material": {
+        "metalness": 0.6,
+        "roughness": 0.45
+      },
+      "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+    },
+    {
+      "id": "rear-brand",
+      "kind": "label",
+      "geometry": {
+        "sizeMm": [
+          31,
+          7
+        ],
+        "centerMm": [
+          0,
+          13,
+          -5.415
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      },
+      "color": "#c5cbc5",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "texture": "rear-brand.svg",
+      "notes": "Text transcribed from V1.2 back photo; typography approximation, QR code deliberately omitted."
+    },
+    {
+      "id": "rear-pad-labels",
+      "kind": "label",
+      "geometry": {
+        "sizeMm": [
+          23,
+          2.8
+        ],
+        "centerMm": [
+          0,
+          -15,
+          -5.415
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      },
+      "color": "#d8ddd4",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "texture": "rear-pad-labels.svg",
+      "notes": "Back-view labels; see official electrical pin table, not this display text, for wiring."
+    }
+  ],
+  "presentation": {
+    "bodySizeMm": [
+      44.8980027,
+      44.8980027,
+      11.10000038
+    ],
+    "screen": {
+      "sizeMm": [
+        38.39,
+        38.39
+      ],
+      "positionMm": [
+        0,
+        0,
+        6.26
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "inspectionGroups": [
+      {
+        "id": "front",
+        "parts": [
+          "front-cover",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          38
+        ],
+        "sourceIds": [
+          "guide-v12",
+          "display"
+        ],
+        "notes": "Display lifted for inspection; offset is a viewer convention."
+      },
+      {
+        "id": "case",
+        "parts": [
+          "shell",
+          "button-boot",
+          "button-power",
+          "button-link",
+          "button-ai"
+        ],
+        "offsetMm": [
+          60,
+          -55,
+          0
+        ],
+        "sourceIds": [
+          "official-enclosure-3mf",
+          "official-assembly-guide"
+        ],
+        "notes": "The three manufacturer parts retain their assembly relationship, including the one-piece white dual-button controller."
+      },
+      {
+        "id": "base",
+        "parts": [
+          "pcb-base",
+          "usb-c",
+          "rear-screw--17--17",
+          "rear-screw--17-17",
+          "rear-screw-17--17",
+          "rear-screw-17-17",
+          "rear-pad-0",
+          "rear-pad-1",
+          "rear-pad-2",
+          "rear-pad-3",
+          "rear-pad-4",
+          "rear-pad-5",
+          "rear-pad-6",
+          "rear-brand",
+          "rear-pad-labels"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -38
+        ],
+        "sourceIds": [
+          "back",
+          "guide-v12"
+        ],
+        "notes": "Photo-derived base-board appearance separated along thickness; estimated internals do not become verified CAD."
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 44.8980027,
+    "height": 44.8980027,
+    "depth": 11.10000038,
+    "unit": "mm",
+    "basis": "manufacturer-cad",
+    "sourceId": "official-enclosure-3mf",
+    "scope": "Main shell only; no back cover or electronics supplied. Whole product manufacturing dimensions remain unverified."
+  },
+  "sourceGeometry": {
+    "sourceSha256": "aa84074593344c37684cc2f36c58b5698ed5b695246e701ff05e49d325c176b3",
+    "unit": "millimeter",
+    "scale": 1,
+    "presentationMatrixRows": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        -5.550025463104248
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "assemblySource": "Metadata/model_settings.config assemble_item (component transforms composed first)",
+    "printingPlateTransformsUsed": false,
+    "triangleCount": 23732,
+    "omittedTriangles": 0,
+    "parts": [
+      {
+        "objectId": 2,
+        "meshId": "1",
+        "path": "3D/Objects/object_2.model",
+        "sha256": "36fbadf2d16d9ebedae05fee3dba645dc387f9d00bf0492d3e5785ecef6735af",
+        "componentMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "assemblyMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            5.550025463104248
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "sourceBoundsMm": [
+          [
+            -22.4500008,
+            -22.4500008,
+            -5.55003023
+          ],
+          [
+            22.4480019,
+            22.4480019,
+            5.54997015
+          ]
+        ],
+        "assemblyBoundsMm": [
+          [
+            -22.4500008,
+            -22.4500008,
+            -4.766895751906475e-06
+          ],
+          [
+            22.4480019,
+            22.4480019,
+            11.099995613104248
+          ]
+        ],
+        "boundsMm": [
+          [
+            -22.4480019,
+            -22.4480019,
+            -5.55003023
+          ],
+          [
+            22.4500008,
+            22.4500008,
+            5.54997015
+          ]
+        ],
+        "color": "#CBC6B8",
+        "sourceVertexCount": 9840,
+        "sourceTriangleCount": 19916,
+        "partitions": {
+          "shell": 19916
+        }
+      },
+      {
+        "objectId": 4,
+        "meshId": "3",
+        "path": "3D/Objects/object_3.model",
+        "sha256": "17d848869148961ec20d8224346f0930d6df620c1c64e308004daf04efa869cc",
+        "componentMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "assemblyMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0004906654357910156
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            21.200000762939453
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            3.7500252723693848
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "sourceBoundsMm": [
+          [
+            -14.8329468,
+            -1.25,
+            -2.6500001
+          ],
+          [
+            14.8329468,
+            1.25,
+            2.6500001
+          ]
+        ],
+        "assemblyBoundsMm": [
+          [
+            -14.83245613456421,
+            19.950000762939453,
+            1.1000251723693846
+          ],
+          [
+            14.833437465435791,
+            22.450000762939453,
+            6.4000253723693845
+          ]
+        ],
+        "boundsMm": [
+          [
+            -14.833437465435791,
+            -22.450000762939453,
+            -4.450000290734863
+          ],
+          [
+            14.83245613456421,
+            -19.950000762939453,
+            0.8499999092651365
+          ]
+        ],
+        "color": "#CBC6B8",
+        "sourceVertexCount": 1490,
+        "sourceTriangleCount": 2976,
+        "partitions": {
+          "button-boot": 1385,
+          "button-power": 1553,
+          "button-link": 38
+        }
+      },
+      {
+        "objectId": 6,
+        "meshId": "5",
+        "path": "3D/Objects/object_4.model",
+        "sha256": "4a4aac3385938ca3bfc54e06e8aca54366cc022d237dc6da02747ff9304c2787",
+        "componentMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "assemblyMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            -13.4280424118042
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -21.350000381469727
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            5.546493411064148
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "sourceBoundsMm": [
+          [
+            -3.42270803,
+            -1.10000038,
+            -3.40093231
+          ],
+          [
+            3.42270803,
+            1.10000038,
+            3.40093231
+          ]
+        ],
+        "assemblyBoundsMm": [
+          [
+            -16.8507504418042,
+            -22.450000761469727,
+            2.145561101064148
+          ],
+          [
+            -10.0053343818042,
+            -20.250000001469726,
+            8.947425721064148
+          ]
+        ],
+        "boundsMm": [
+          [
+            10.0053343818042,
+            20.250000001469726,
+            -3.4044643620401
+          ],
+          [
+            16.8507504418042,
+            22.450000761469727,
+            3.3974002579599
+          ]
+        ],
+        "color": "#FF671F",
+        "sourceVertexCount": 422,
+        "sourceTriangleCount": 840,
+        "partitions": {
+          "button-ai": 840
+        }
+      }
+    ],
+    "whiteButtonPartition": "Complete triangles grouped by platform centroid X: BOOT < -4.5mm, POWER > 4.5mm, center linkage otherwise; no clipping, duplicate or omitted triangles."
+  },
+  "provenance": {
+    "method": "manufacturer enclosure CAD with separately identified derived display and UNKNOWN board placeholders",
+    "sources": [
+      {
+        "id": "guide-v12",
+        "title": "Espressif ESP-Mosaico CoreBoard V1.2 hardware guide",
+        "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/en/esp-mosaico/user_guide.rst",
+        "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/en/esp-mosaico/user_guide.rst",
+        "status": "fetched",
+        "fetchedAt": "2026-11-14T08:10:06Z",
+        "sha256": "d06a2179c2f071d106eaec8d440274fccc71aa51d011767a05526a98bf7f8213",
+        "bytes": 28306,
+        "mediaType": "text/plain",
+        "kind": "manufacturer-document",
+        "archiveName": "guide-v12.rst",
+        "notes": "Downloaded for review; content hash retained. Original remains at publisher; archiveName identifies the local review input, not a public mirrored file."
+      },
+      {
+        "id": "front",
+        "title": "front.png",
+        "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-front.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-front.png",
+        "status": "fetched",
+        "fetchedAt": "2026-11-14T08:10:06Z",
+        "sha256": "9b6a7c64c534dfd3092a4913e1b6bf3fe6b911d9c021b93cf1334ff3a94a7226",
+        "bytes": 261957,
+        "mediaType": "image/png",
+        "kind": "manufacturer-document",
+        "archiveName": "front.png",
+        "notes": "Downloaded for review; content hash retained. Original remains at publisher; archiveName identifies the local review input, not a public mirrored file."
+      },
+      {
+        "id": "back",
+        "title": "back.png",
+        "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-back.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-back.png",
+        "status": "fetched",
+        "fetchedAt": "2026-11-14T08:10:07Z",
+        "sha256": "44a5b22579d7c8b31fc5f5571859e3a86e881f5fc678341d851198853c7beb8e",
+        "bytes": 354874,
+        "mediaType": "image/png",
+        "kind": "manufacturer-document",
+        "archiveName": "back.png",
+        "notes": "Downloaded for review; content hash retained. Original remains at publisher; archiveName identifies the local review input, not a public mirrored file."
+      },
+      {
+        "id": "isometric",
+        "title": "isometric.png",
+        "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-isometric.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-isometric.png",
+        "status": "fetched",
+        "fetchedAt": "2026-11-14T08:10:07Z",
+        "sha256": "7b9005a7b65a1ef74b42cab2c1650b8ad8c3afa3bc9b3453d0ee64b2bc4a75c3",
+        "bytes": 294080,
+        "mediaType": "image/png",
+        "kind": "manufacturer-document",
+        "archiveName": "isometric.png",
+        "notes": "Downloaded for review; content hash retained. Original remains at publisher; archiveName identifies the local review input, not a public mirrored file."
+      },
+      {
+        "id": "core-front",
+        "title": "core-front.png",
+        "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-coreboard-front.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-coreboard-front.png",
+        "status": "fetched",
+        "fetchedAt": "2026-11-14T08:10:08Z",
+        "sha256": "6671b400a8544daebf323ad20d9c683c860e9c36ba2ad4009d56975ffa39c21c",
+        "bytes": 581723,
+        "mediaType": "image/png",
+        "kind": "manufacturer-document",
+        "archiveName": "core-front.png",
+        "notes": "Downloaded for review; content hash retained. Original remains at publisher; archiveName identifies the local review input, not a public mirrored file."
+      },
+      {
+        "id": "base-back",
+        "title": "base-back.png",
+        "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-baseboard-back.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-baseboard-back.png",
+        "status": "fetched",
+        "fetchedAt": "2026-11-14T08:10:09Z",
+        "sha256": "81b49b144266d33106b2139573f4e20de3b8eebb38ab34284b50a3be575b8d6f",
+        "bytes": 418320,
+        "mediaType": "image/png",
+        "kind": "manufacturer-document",
+        "archiveName": "base-back.png",
+        "notes": "Downloaded for review; content hash retained. Original remains at publisher; archiveName identifies the local review input, not a public mirrored file."
+      },
+      {
+        "id": "display",
+        "title": "H0216F002AMT004-1 V1 display specification",
+        "url": "https://dl.espressif.com/AE/H0216F002AMT004-1%20V1%E8%A7%84%E6%A0%BC%E4%B9%A62.16%E5%AF%B8%20480X480%20QSPI%20MIPI%20%20AMOLED.pdf",
+        "resolvedUrl": "https://dl.espressif.com/AE/H0216F002AMT004-1%20V1%E8%A7%84%E6%A0%BC%E4%B9%A62.16%E5%AF%B8%20480X480%20QSPI%20MIPI%20%20AMOLED.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-11-14T08:10:10Z",
+        "sha256": "1742d661a6ec37b16bda96bb1f5baf2ffd010a1efa46d13d5b983fb9fc0d3a60",
+        "bytes": 1765331,
+        "mediaType": "binary/octet-stream",
+        "kind": "manufacturer-document",
+        "archiveName": "display.pdf",
+        "notes": "Downloaded for review; content hash retained. Original remains at publisher; archiveName identifies the local review input, not a public mirrored file."
+      },
+      {
+        "id": "schematic-core",
+        "title": "schematic-core.pdf",
+        "url": "https://dl.espressif.com/AE/Mosaico/SCH_SCH_ESP-Mosaico_CoreBoard_V1_2_1_2026-09-24.pdf",
+        "resolvedUrl": "https://dl.espressif.com/AE/Mosaico/SCH_SCH_ESP-Mosaico_CoreBoard_V1_2_1_2026-09-24.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-11-14T08:10:11Z",
+        "sha256": "49b671f6d7d120f9dd3d165003e47382c9409fdc3d1584156df98c3ef5500e3b",
+        "bytes": 845632,
+        "mediaType": "binary/octet-stream",
+        "kind": "manufacturer-document",
+        "archiveName": "schematic-core.pdf",
+        "notes": "Downloaded for review; content hash retained. Original remains at publisher; archiveName identifies the local review input, not a public mirrored file."
+      },
+      {
+        "id": "schematic-base",
+        "title": "schematic-base.pdf",
+        "url": "https://dl.espressif.com/AE/Mosaico/SCH_SCH_ESP-Mosaico_BaseBoard_A_V1_2_1_2026-09-24.pdf",
+        "resolvedUrl": "https://dl.espressif.com/AE/Mosaico/SCH_SCH_ESP-Mosaico_BaseBoard_A_V1_2_1_2026-09-24.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-11-14T08:10:11Z",
+        "sha256": "5ee0ca2740d204199af46ca234d9e11539700829e27ed1031b6d5e1ee82de71a",
+        "bytes": 351756,
+        "mediaType": "binary/octet-stream",
+        "kind": "manufacturer-document",
+        "archiveName": "schematic-base.pdf",
+        "notes": "Downloaded for review; content hash retained. Original remains at publisher; archiveName identifies the local review input, not a public mirrored file."
+      },
+      {
+        "id": "official-hardware-hub",
+        "title": "ESP-Mosaico official Core Unit enclosure",
+        "kind": "manufacturer-page",
+        "status": "fetched",
+        "url": "https://mosaico.ai/en/hardware/bzWKymkXPu95",
+        "resolvedUrl": "https://mosaico.ai/en/hardware/bzWKymkXPu95",
+        "httpStatus": 200,
+        "fetchedAt": "2026-11-14T16:02:58.333283+00:00",
+        "bytes": 317800,
+        "sha256": "0d45e91d2cac6ad93589eb5e3602ad52527f29c40dbd0cc2977b28848413a108",
+        "mediaType": "text/html; charset=utf-8",
+        "archiveName": "hardware-core.html"
+      },
+      {
+        "id": "official-enclosure-3mf",
+        "title": "ESP-MOSAICO enclosure 3MF",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "url": "https://mosaico.ai/api/v1/files/attachments/1/9734120a8783.3mf",
+        "resolvedUrl": "https://mosaico.ai/api/v1/files/attachments/1/9734120a8783.3mf",
+        "httpStatus": 200,
+        "fetchedAt": "2026-11-14T16:03:31.087704+00:00",
+        "bytes": 17727347,
+        "sha256": "aa84074593344c37684cc2f36c58b5698ed5b695246e701ff05e49d325c176b3",
+        "mediaType": "application/octet-stream",
+        "archiveName": "ESP-MOSAICO.3mf",
+        "discoveredFrom": "https://mosaico.ai/en/hardware/bzWKymkXPu95"
+      },
+      {
+        "id": "official-assembly-guide",
+        "title": "ESP-Mosaico official assembly guide",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "url": "https://mosaico.ai/api/v1/files/attachments/1/255888ae365a.pdf",
+        "resolvedUrl": "https://mosaico.ai/api/v1/files/attachments/1/255888ae365a.pdf",
+        "httpStatus": 200,
+        "fetchedAt": "2026-11-14T16:03:30.600666+00:00",
+        "bytes": 4786199,
+        "sha256": "0798e39de4583f2b01d78bd0cd2318fb715ab5c2dd5180c4ff917c3b199957bf",
+        "mediaType": "application/pdf",
+        "archiveName": "assembly-guide.pdf",
+        "discoveredFrom": "https://mosaico.ai/en/hardware/bzWKymkXPu95"
+      }
+    ],
+    "generator": "tools/build-mosaico-model.py",
+    "license": "Official enclosure/button geometry: MakerWorld Exclusive License (unchanged). No open redistribution license is claimed. Independently generated display/placeholder geometry and text SVG use repository MIT; manufacturer references and trademarks retain their original rights.",
+    "licenseFile": "LICENSE-Model.txt",
+    "sourceAuthor": "ESP-Mosaico",
+    "materialBasis": "Original colors follow the 3MF print-profile filament_colour/extruder fields (#CBC6B8 shell/white dual key, #FF671F AI key), not calibrated production-plastic measurements."
+  },
+  "limitations": [
+    "Only the shell and two button components come from manufacturer CAD; its original license is retained.",
+    "No back cover is present in this 3MF. The visible rear surface is an estimated PCB-base placeholder with photo-derived text/pads/screw heads.",
+    "The source part has no explicit V1.2 mechanical revision; matching to V1.2 is limited to official assembly guide and visible layout. Whole-product 1:1 or manufacturing tolerance acceptance is not claimed.",
+    "Display XY and cover thickness come from the panel datasheet; cover corner radius, seated Z and all internal board dimensions are estimates.",
+    "Two UNKNOWN board placeholders preserve stable IDs; wiring, battery, speaker, connector insertion depth and hidden fastener geometry remain unverified.",
+    "POWER and the white center linkage have no GPIO hotspot. No reference photo or generated UI covers the guest framebuffer."
+  ],
+  "artifacts": {
+    "geometry.bin": "6b4a9c8d9f1256b20ea684cd3d6991ac2c1ec8af446e0bba85f37a9fbcbcebfb",
+    "rear-brand.svg": "d1c3aa26623874bc14ffb773631c3d8a60e922b1df9deefc2fefec90b9e9c1ce",
+    "rear-pad-labels.svg": "4915aa99fdab03a7f37680447c9fe4ef21921891d7d71212067a25093994e2ee",
+    "LICENSE-Model.txt": "f3f51087f71179c0037575adbf65b44338f579b767994676d7b92411b1afa9a1",
+    "source-manifest.json": "e49c0bd5eac82c8408fbd4f3ad1e4818ee29bcb6d2d55d01b0e92141516946df"
+  }
+}
