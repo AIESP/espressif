@@ -14,23 +14,49 @@
     },
     {
       "path": "web/platform/assets/espressif-esp-mosaico/geometry.bin",
-      "sha256": "6b4a9c8d9f1256b20ea684cd3d6991ac2c1ec8af446e0bba85f37a9fbcbcebfb",
+      "sha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
       "bytes": 1723680,
       "mode": 420,
       "storage": {
         "module": "espressif-runtime",
-        "path": "objects/6b/6b4a9c8d9f1256b20ea684cd3d6991ac2c1ec8af446e0bba85f37a9fbcbcebfb.bin"
-      }
+        "path": "objects/6e/6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338.bin"
+      },
+      "migrationSource": {
+        "sha256": "6b4a9c8d9f1256b20ea684cd3d6991ac2c1ec8af446e0bba85f37a9fbcbcebfb",
+        "bytes": 1723680,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-espressif-20261201/adoption.json",
+          "payloadSha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
+          "scope": "Model geometry/port/display placement only; physical mating and firmware claims unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/espressif-esp-mosaico/model.json",
-      "sha256": "ab765fac8b59ae66fe7c9a4727c73fc07ad44a47f38441bf4e17c9fc53c9b6df",
-      "bytes": 34483,
+      "sha256": "c5ffd63d39ef2c31c8564f021d96894df54c2a1bf3f6e6ebd23041ff1cf816a0",
+      "bytes": 38633,
       "mode": 420,
       "storage": {
         "module": "espressif-runtime",
         "path": "models/espressif-esp-mosaico/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "ab765fac8b59ae66fe7c9a4727c73fc07ad44a47f38441bf4e17c9fc53c9b6df",
+        "bytes": 34483,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-espressif-20261201/adoption.json",
+          "payloadSha256": "c5ffd63d39ef2c31c8564f021d96894df54c2a1bf3f6e6ebd23041ff1cf816a0",
+          "scope": "Model geometry/port/display placement only; physical mating and firmware claims unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/espressif-esp-mosaico/rear-brand.svg",

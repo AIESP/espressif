@@ -152,20 +152,22 @@
         [
           -21.65,
           -21.65,
-          5.55
+          4.75
         ],
         [
           21.65,
           21.65,
-          6.25
+          5.45
         ]
       ],
       "basis": "manufacturer-datasheet-and-estimated-placement",
       "sourceIds": [
         "display",
-        "front"
+        "front",
+        "official-enclosure-3mf",
+        "official-assembly-guide"
       ],
-      "notes": "43.3mm square and 0.7mm cover thickness from H0216F002AMT004-1; corner radius and seated Z are estimates."
+      "notes": "43.3mm square / 0.7mm thickness from H0216F002AMT004-1. Bottom seated on CAD ledge Z=4.74997 (numeric gap 0.00003mm). Top is 0.09997mm below CAD rim; R5 corner is an estimate constrained by datasheet outline and CAD opening, not a manufacturer radius dimension."
     }
   ],
   "derivedParts": [
@@ -234,27 +236,29 @@
       "kind": "connector-visual",
       "geometry": {
         "centerMm": [
-          0,
+          0.001,
           -21.95,
-          -1.8
+          -1.6310275
         ],
         "rotation": [
           1.5707963267948966,
           0,
           0
-        ]
+        ],
+        "depthMm": 3.2
       },
       "color": "#333a39",
       "basis": "image-measurement",
       "sourceIds": [
-        "isometric",
-        "front",
-        "back"
+        "guide-v12",
+        "back",
+        "official-enclosure-3mf"
       ],
       "connectorType": "USB-C",
       "allowConnections": false,
       "connectionStatus": "visual-only-unverified",
-      "notes": "Generic visual mouth seated inside the original CAD USB opening; connector type and insertion depth are not manufacturer CAD."
+      "notes": "Recentered in manufacturer CAD capsule (X≈0.001, Z≈-1.63103). Mouth 0.498mm behind shell outside face, estimated from photograph; generic recessed USB-C sleeve/tongue, hidden depth 3.2mm is an estimate, not insertion acceptance. USB belongs to CoreBoard per guide-v12.",
+      "housingVariant": "recessed"
     },
     {
       "id": "rear-screw--17--17",
@@ -609,6 +613,76 @@
       ],
       "texture": "rear-pad-labels.svg",
       "notes": "Back-view labels; see official electrical pin table, not this display text, for wiring."
+    },
+    {
+      "id": "module-left",
+      "kind": "connector-visual",
+      "connectorType": "2.54mm-female-header",
+      "geometry": {
+        "centerMm": [
+          -21.95,
+          0.014,
+          -2.0510275
+        ],
+        "rotation": [
+          -1.5707963267948966,
+          -1.5707963267948966,
+          0
+        ],
+        "rows": 2,
+        "cols": 10,
+        "pitchMm": 2.54,
+        "widthMm": 25.8,
+        "heightMm": 5.22,
+        "depthMm": 4
+      },
+      "housingColor": "#202327",
+      "basis": "manufacturer-cad-hole-grid-and-photo-estimated-housing",
+      "sourceIds": [
+        "guide-v12",
+        "back",
+        "base-back",
+        "schematic-base",
+        "official-enclosure-3mf"
+      ],
+      "allowConnections": false,
+      "connectionStatus": "visual-only-unverified",
+      "notes": "H2 left / H1 right by front-view identity in guide-v12. Twenty female cavities align to 2.54mm CAD shell hole grid; mouth recessed approximately 0.5mm. BaseBoard carrier confirmed in guide-v12. Schematic names B-2200R20P-B120, but manufacturer connector drawing/hidden depth and pin1 spatial mapping not obtained; generic housing dimensions remain estimates."
+    },
+    {
+      "id": "module-right",
+      "kind": "connector-visual",
+      "connectorType": "2.54mm-female-header",
+      "geometry": {
+        "centerMm": [
+          21.95,
+          0.014,
+          -2.0510275
+        ],
+        "rotation": [
+          1.5707963267948966,
+          1.5707963267948966,
+          0
+        ],
+        "rows": 2,
+        "cols": 10,
+        "pitchMm": 2.54,
+        "widthMm": 25.8,
+        "heightMm": 5.22,
+        "depthMm": 4
+      },
+      "housingColor": "#202327",
+      "basis": "manufacturer-cad-hole-grid-and-photo-estimated-housing",
+      "sourceIds": [
+        "guide-v12",
+        "back",
+        "base-back",
+        "schematic-base",
+        "official-enclosure-3mf"
+      ],
+      "allowConnections": false,
+      "connectionStatus": "visual-only-unverified",
+      "notes": "H2 left / H1 right by front-view identity in guide-v12. Twenty female cavities align to 2.54mm CAD shell hole grid; mouth recessed approximately 0.5mm. BaseBoard carrier confirmed in guide-v12. Schematic names B-2200R20P-B120, but manufacturer connector drawing/hidden depth and pin1 spatial mapping not obtained; generic housing dimensions remain estimates."
     }
   ],
   "presentation": {
@@ -625,7 +699,7 @@
       "positionMm": [
         0,
         0,
-        6.26
+        5.46
       ],
       "rotation": [
         0,
@@ -675,7 +749,6 @@
         "id": "base",
         "parts": [
           "pcb-base",
-          "usb-c",
           "rear-screw--17--17",
           "rear-screw--17-17",
           "rear-screw-17--17",
@@ -688,7 +761,9 @@
           "rear-pad-5",
           "rear-pad-6",
           "rear-brand",
-          "rear-pad-labels"
+          "rear-pad-labels",
+          "module-left",
+          "module-right"
         ],
         "offsetMm": [
           0,
@@ -699,7 +774,7 @@
           "back",
           "guide-v12"
         ],
-        "notes": "Photo-derived base-board appearance separated along thickness; estimated internals do not become verified CAD."
+        "notes": "BaseBoard carrier for left H2/right H1 headers and rear pads confirmed by guide-v12. USB stays fixed with pcb-main, the CoreBoard reference; it must not move with BaseBoard."
       }
     ]
   },
@@ -1226,7 +1301,7 @@
         "discoveredFrom": "https://mosaico.ai/en/hardware/bzWKymkXPu95"
       }
     ],
-    "generator": "tools/build-mosaico-model.py",
+    "generator": "tools/build-mosaico-model.py followed by tools/build-espressif-ports-payload.py",
     "license": "Official enclosure/button geometry: MakerWorld Exclusive License (unchanged). No open redistribution license is claimed. Independently generated display/placeholder geometry and text SVG use repository MIT; manufacturer references and trademarks retain their original rights.",
     "licenseFile": "LICENSE-Model.txt",
     "sourceAuthor": "ESP-Mosaico",
@@ -1236,15 +1311,47 @@
     "Only the shell and two button components come from manufacturer CAD; its original license is retained.",
     "No back cover is present in this 3MF. The visible rear surface is an estimated PCB-base placeholder with photo-derived text/pads/screw heads.",
     "The source part has no explicit V1.2 mechanical revision; matching to V1.2 is limited to official assembly guide and visible layout. Whole-product 1:1 or manufacturing tolerance acceptance is not claimed.",
-    "Display XY and cover thickness come from the panel datasheet; cover corner radius, seated Z and all internal board dimensions are estimates.",
+    "Display XY and cover thickness come from the panel datasheet; cover corner radius and all internal board dimensions are estimates; cover Z is seated to the manufacturer CAD ledge, with whole-product assembly still unverified.",
     "Two UNKNOWN board placeholders preserve stable IDs; wiring, battery, speaker, connector insertion depth and hidden fastener geometry remain unverified.",
-    "POWER and the white center linkage have no GPIO hotspot. No reference photo or generated UI covers the guest framebuffer."
+    "POWER and the white center linkage have no GPIO hotspot. No reference photo or generated UI covers the guest framebuffer.",
+    "Left/right 2x10 female headers now have separate hollow visual bodies aligned to the official shell hole grid; exact connector drawing, recess depth, physical pin1 and mating stop remain unverified.",
+    "Four stable port IDs have carrier-local anchors; none grants firmware compatibility or connection permission. USB carrier corrected from BaseBoard to CoreBoard."
   ],
   "artifacts": {
-    "geometry.bin": "6b4a9c8d9f1256b20ea684cd3d6991ac2c1ec8af446e0bba85f37a9fbcbcebfb",
+    "geometry.bin": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
     "rear-brand.svg": "d1c3aa26623874bc14ffb773631c3d8a60e922b1df9deefc2fefec90b9e9c1ce",
     "rear-pad-labels.svg": "4915aa99fdab03a7f37680447c9fe4ef21921891d7d71212067a25093994e2ee",
     "LICENSE-Model.txt": "f3f51087f71179c0037575adbf65b44338f579b767994676d7b92411b1afa9a1",
     "source-manifest.json": "e49c0bd5eac82c8408fbd4f3ad1e4818ee29bcb6d2d55d01b0e92141516946df"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "back-pads",
+      "type": "test-pads",
+      "parentPart": "pcb-base",
+      "positionMm": [
+        0,
+        -12,
+        -0.58
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        -1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "back",
+        "base-back",
+        "guide-v12"
+      ],
+      "basis": "photo-estimated-pad-row",
+      "allowConnections": false,
+      "notes": "Anchor is exposed rear face center of seven existing pads, at assembled Z=-5.48. Pad pitch, shape and row placement remain photo estimates; no pogo mating part, stop or electrical ordering is inferred."
+    }
+  ]
 }
