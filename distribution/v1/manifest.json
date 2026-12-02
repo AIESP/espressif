@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "encoderSha256": "dc8a735316bf8d60dd67778d3a89092f5c94ff4d575c3878d4975b8623b57373",
+  "objects": [
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/be18de922a7d34be8f2123a2c1afe8ca5dcb7e520d019a1f013e4162f7be188f.bin.gz",
+      "wire": {
+        "sha256": "be18de922a7d34be8f2123a2c1afe8ca5dcb7e520d019a1f013e4162f7be188f",
+        "bytes": 272676,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
+        "bytes": 1723680
+      },
+      "sources": [
+        {
+          "logicalPath": "espressif-esp-mosaico/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "be18de922a7d34be8f2123a2c1afe8ca5dcb7e520d019a1f013e4162f7be188f",
+            "bytes": 272676,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "espressif",
+            "commit": "a12013175f3484b5b4ea57c7c6c7051078f3d085",
+            "path": "runtime/objects/6e/6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338.bin",
+            "sha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
+            "bytes": 1723680
+          }
+        }
+      ]
+    }
+  ]
+}
