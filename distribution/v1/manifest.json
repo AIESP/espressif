@@ -28,6 +28,21 @@
             "sha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
             "bytes": 1723680
           }
+        },
+        {
+          "logicalPath": "espressif-esp-mosaico/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "be18de922a7d34be8f2123a2c1afe8ca5dcb7e520d019a1f013e4162f7be188f",
+            "bytes": 272676,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "espressif",
+            "commit": "748125188309c35e389b6ddbf516f876ae63028d",
+            "path": "runtime/objects/6e/6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338.bin",
+            "sha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
+            "bytes": 1723680
+          }
         }
       ]
     }
