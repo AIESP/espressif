@@ -3,6 +3,26 @@
   "id": "espressif-sources",
   "files": [
     {
+      "path": "web/platform/assets/espressif-esp-mosaico/header-body-photo-plan.json",
+      "addedAfterImport": true,
+      "sha256": "14fa3d50fcbe761c87287a164b74a2063877c9d24ff343f38b08c85e37bb4450",
+      "bytes": 4077,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "14fa3d50fcbe761c87287a164b74a2063877c9d24ff343f38b08c85e37bb4450",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/14/14fa3d50fcbe761c87287a164b74a2063877c9d24ff343f38b08c85e37bb4450.json"
+      }
+    },
+    {
       "path": "web/platform/assets/espressif-esp-mosaico/model-plan.json",
       "addedAfterImport": true,
       "sha256": "7fb9f93939e892413dd8331dae2bb35ba3a1feec26f3b4fbcf342fd6f64ae636",
@@ -41,8 +61,8 @@
     },
     {
       "path": "controllers/espressif-esp-mosaico/index.json",
-      "sha256": "2c9693e94ad68c036177aa0a14cca745904bcbb6dfdaf65d7ab69c39cd50b52b",
-      "bytes": 1997
+      "sha256": "c57e8807758baac5c7abab9619c3f22fe01cf57e9f6c8a15af793a9cc9177db2",
+      "bytes": 3475
     },
     {
       "path": "shared/model-owners.json",
@@ -53,6 +73,11 @@
       "path": "shared/source-archives-round07-final47.json",
       "sha256": "1f8384e2a81e442e522ce5a76520ef3f12caf30d718b6d0a8e0ba34f4f2a50e3",
       "bytes": 8335
+    },
+    {
+      "path": "shared/source-archives-round09-nine-role.json",
+      "sha256": "b9f05a57da4f35f15beff9ce402c97943139d0b2c4fc6050cdbb8deb693bbdc7",
+      "bytes": 5249
     }
   ]
 }

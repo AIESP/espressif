@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "full-source-archive-alias-registry",
+  "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+  "scopeRoles": 9,
+  "scope": "Source archive records only; no extra runtime aliases/copies. Existing logical owner/entry/storage is preserved, including43 runtime photographs. Historical100 unlocated source rows remain unchanged in KB and separately diagnosed.",
+  "aliases": [
+    {
+      "productId": "espressif-esp-mosaico",
+      "sourceId": "header-distributor-listing",
+      "logicalArchiveAlias": "docs/platform/research/sources/espressif-esp-mosaico/header-distributor-listing.html",
+      "existingLogicalOwner": null,
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "url": "https://jlcpcb.com/partdetail/125681-B_2200R20PB120/C124406",
+        "resolvedUrl": "https://jlcpcb.com/partdetail/125681-B_2200R20PB120/C124406",
+        "fetchedAt": "2026-12-02T08:44:08.878417Z",
+        "mediaType": "text/html; charset=utf-8",
+        "bytes": 414598,
+        "sha256": "f831651273b50029c1af0f31c9c04f117a8b59d2a77f31fa1d9f4536b35778ec",
+        "status": "fetched",
+        "id": "header-distributor-listing",
+        "title": "Exact B-2200R20P-B120/C124406 supplier listing",
+        "kind": "manufacturer-document",
+        "archiveName": "header-distributor-listing.html",
+        "notes": "Supplier attribution and PDF link only. Current-price/stock and generated session/ephemeral URL values are not model facts. Original HTML is a private review input, not mirrored into the runtime assets.",
+        "acquisitionTimestampOriginal": "2026-12-02T08:44:08.878417+00:00",
+        "receiptTimeNote": "CanonicalUTC Z is the same instant as acquisitionTimestampOriginal; the original private request receipt and model provenance literal are retained."
+      },
+      "archiveName": "header-distributor-listing.html",
+      "url": "https://jlcpcb.com/partdetail/125681-B_2200R20PB120/C124406",
+      "fetchedAt": "2026-12-02T08:44:08.878417Z",
+      "sha256": "f831651273b50029c1af0f31c9c04f117a8b59d2a77f31fa1d9f4536b35778ec",
+      "bytes": 414598,
+      "storedSha256": "f831651273b50029c1af0f31c9c04f117a8b59d2a77f31fa1d9f4536b35778ec",
+      "storedBytes": 414598,
+      "encoding": "identity",
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/f8/f831651273b50029c1af0f31c9c04f117a8b59d2a77f31fa1d9f4536b35778ec.html"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "sourceOnlyNeverRuntimeOrPages": true
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "sourceId": "header-series-drawing",
+      "logicalArchiveAlias": "docs/platform/research/sources/espressif-esp-mosaico/header-series-drawing.pdf",
+      "existingLogicalOwner": null,
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "header-series-drawing",
+        "title": "Ckmtw220R-2*XP H8.5mm REV A drawing via public mirror, byte-matched actual JLC download",
+        "url": "https://wiki.adom.inc/api/pages/adom/b-2200r20p-b120/files/docs/b-2200r20p-b120-datasheet.pdf?v=9690737118dd.b1",
+        "resolvedUrl": "https://wiki.adom.inc/api/pages/adom/b-2200r20p-b120/files/docs/b-2200r20p-b120-datasheet.pdf?v=9690737118dd.b1",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T08:52:25.964817Z",
+        "mediaType": "application/pdf",
+        "bytes": 544021,
+        "sha256": "9aaf464aa81271f10be0ff7ae8dce64d20964e03e05e67b2758d779f11cd3dba",
+        "kind": "manufacturer-document",
+        "archiveName": "header-series-drawing.pdf",
+        "notes": "Manufacturer drawing title is generic220R-2*XP H8.5mm,2009-05-19 REV A. Exact supplier portal C124406/JLC links this body, actual signed JLC download was independently byte-matched. Mirror text/AI-derived symbols/pin mappings are not used. Drawing8.5mm depth is in conflict with same-SKU basefront photo conditional footprint, so it is not substituted for final assembly depth. Public mirrorURL retained; ephemeral signed primary query omitted from public record and preserved only in private input receipt.",
+        "acquisitionTimestampOriginal": "2026-12-02T08:52:25.964817+00:00",
+        "receiptTimeNote": "CanonicalUTC Z is the same instant as acquisitionTimestampOriginal; the original private request receipt and model provenance literal are retained."
+      },
+      "archiveName": "header-series-drawing.pdf",
+      "url": "https://wiki.adom.inc/api/pages/adom/b-2200r20p-b120/files/docs/b-2200r20p-b120-datasheet.pdf?v=9690737118dd.b1",
+      "fetchedAt": "2026-12-02T08:52:25.964817Z",
+      "sha256": "9aaf464aa81271f10be0ff7ae8dce64d20964e03e05e67b2758d779f11cd3dba",
+      "bytes": 544021,
+      "storedSha256": "9aaf464aa81271f10be0ff7ae8dce64d20964e03e05e67b2758d779f11cd3dba",
+      "storedBytes": 544021,
+      "encoding": "identity",
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/9a/9aaf464aa81271f10be0ff7ae8dce64d20964e03e05e67b2758d779f11cd3dba.pdf"
+      },
+      "aliasNotANewHTTPFetch": true,
+      "existingDeclaredRuntimePhotoAndTextureUsesRetained": true,
+      "sourceOnlyNeverRuntimeOrPages": true
+    }
+  ]
+}

@@ -32,6 +32,46 @@
       }
     },
     {
+      "path": "web/platform/assets/espressif-esp-mosaico/VISIBLE-PCB-SOURCES.txt",
+      "sha256": "0e9e65374daf94e414e7e8a91e8307099c636d0ec41ecd931d0b83f2975229a3",
+      "bytes": 2064,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/VISIBLE-PCB-SOURCES.txt"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/assembled-rear-reference-variant.json",
+      "sha256": "e27123bca06dcc4b4a7829c03d3508c7cb763861b2edfea3d8eb23f4fa674ba9",
+      "bytes": 3246,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/assembled-rear-reference-variant.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/battery-source-label.svg",
+      "sha256": "b5ccf6bf8c517398bd0c0590352493e8fec5001f36537064767c23ccc7808b8d",
+      "bytes": 287,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "objects/b5/b5ccf6bf8c517398bd0c0590352493e8fec5001f36537064767c23ccc7808b8d.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/coreboard-source-name.svg",
+      "sha256": "c359f6f627334c8ae92688e4a9f5e411d03b3b78e0446fea8c8e522513d761a4",
+      "bytes": 405,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "objects/c3/c359f6f627334c8ae92688e4a9f5e411d03b3b78e0446fea8c8e522513d761a4.svg"
+      }
+    },
+    {
       "path": "web/platform/assets/espressif-esp-mosaico/geometry.bin",
       "sha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
       "bytes": 1723680,
@@ -56,12 +96,12 @@
     },
     {
       "path": "web/platform/assets/espressif-esp-mosaico/model.json",
-      "sha256": "b141fc1e9933098c17f5ddfcd80ade98109d5d8d07aa56bb709a6b6c15007fa1",
-      "bytes": 961298,
+      "sha256": "79318548614e8127c73f49632375a35df157e00f690e32ffd3af38a2d317b054",
+      "bytes": 965142,
       "mode": 420,
       "storage": {
         "module": "espressif-runtime",
-        "path": "models/espressif-esp-mosaico/model.json"
+        "path": "objects/79/79318548614e8127c73f49632375a35df157e00f690e32ffd3af38a2d317b054.json"
       },
       "migrationSource": {
         "sha256": "ab765fac8b59ae66fe7c9a4727c73fc07ad44a47f38441bf4e17c9fc53c9b6df",
@@ -80,6 +120,13 @@
           "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
           "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
           "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "79318548614e8127c73f49632375a35df157e00f690e32ffd3af38a2d317b054",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
         }
       ]
     },
@@ -228,69 +275,6 @@
       }
     },
     {
-      "path": "web/platform/knowledge/espressif-esp-mosaico.json",
-      "sha256": "b9cc7f9f23132a01286cd1fa53c0d1cd6981f2ad9ca154625e411a8f966f6b0f",
-      "bytes": 56766,
-      "mode": 420,
-      "storage": {
-        "module": "espressif-runtime",
-        "path": "knowledge/espressif-esp-mosaico.json"
-      },
-      "migrationSource": {
-        "sha256": "92f66e57a328d78ea90ae74ac01e32a3657bb9cd67bc69050eefd7d8cd8b4f13",
-        "bytes": 30941,
-        "mode": 420
-      },
-      "updateProvenance": [
-        {
-          "kind": "round06-six-brand-source-model-port-knowledge-repair",
-          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
-          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
-          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
-        }
-      ]
-    },
-    {
-      "path": "web/platform/assets/espressif-esp-mosaico/VISIBLE-PCB-SOURCES.txt",
-      "sha256": "0e9e65374daf94e414e7e8a91e8307099c636d0ec41ecd931d0b83f2975229a3",
-      "bytes": 2064,
-      "mode": 420,
-      "storage": {
-        "module": "espressif-runtime",
-        "path": "models/espressif-esp-mosaico/VISIBLE-PCB-SOURCES.txt"
-      }
-    },
-    {
-      "path": "web/platform/assets/espressif-esp-mosaico/assembled-rear-reference-variant.json",
-      "sha256": "e27123bca06dcc4b4a7829c03d3508c7cb763861b2edfea3d8eb23f4fa674ba9",
-      "bytes": 3246,
-      "mode": 420,
-      "storage": {
-        "module": "espressif-runtime",
-        "path": "models/espressif-esp-mosaico/assembled-rear-reference-variant.json"
-      }
-    },
-    {
-      "path": "web/platform/assets/espressif-esp-mosaico/battery-source-label.svg",
-      "sha256": "b5ccf6bf8c517398bd0c0590352493e8fec5001f36537064767c23ccc7808b8d",
-      "bytes": 287,
-      "mode": 420,
-      "storage": {
-        "module": "espressif-runtime",
-        "path": "objects/b5/b5ccf6bf8c517398bd0c0590352493e8fec5001f36537064767c23ccc7808b8d.svg"
-      }
-    },
-    {
-      "path": "web/platform/assets/espressif-esp-mosaico/coreboard-source-name.svg",
-      "sha256": "c359f6f627334c8ae92688e4a9f5e411d03b3b78e0446fea8c8e522513d761a4",
-      "bytes": 405,
-      "mode": 420,
-      "storage": {
-        "module": "espressif-runtime",
-        "path": "objects/c3/c359f6f627334c8ae92688e4a9f5e411d03b3b78e0446fea8c8e522513d761a4.svg"
-      }
-    },
-    {
       "path": "web/platform/assets/espressif-esp-mosaico/v12-baseboard-brand-gold.png",
       "sha256": "cdc7e64e9a039629307af5dd0a5633eccc92a49e89373a1277f2469597c712a3",
       "bytes": 37469,
@@ -379,6 +363,36 @@
         "module": "espressif-runtime",
         "path": "models/espressif-esp-mosaico/visible-pcb-plan.json"
       }
+    },
+    {
+      "path": "web/platform/knowledge/espressif-esp-mosaico.json",
+      "sha256": "429e472fe1ee813217ef9e176b4c3998c75782fa6754fc9208b390d31ead7101",
+      "bytes": 64346,
+      "mode": 420,
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "objects/42/429e472fe1ee813217ef9e176b4c3998c75782fa6754fc9208b390d31ead7101.json"
+      },
+      "migrationSource": {
+        "sha256": "92f66e57a328d78ea90ae74ac01e32a3657bb9cd67bc69050eefd7d8cd8b4f13",
+        "bytes": 30941,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        },
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "429e472fe1ee813217ef9e176b4c3998c75782fa6754fc9208b390d31ead7101",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     }
   ],
   "dependencies": [],
@@ -400,8 +414,8 @@
     },
     {
       "path": "controllers/espressif-esp-mosaico/index.json",
-      "sha256": "2c9693e94ad68c036177aa0a14cca745904bcbb6dfdaf65d7ab69c39cd50b52b",
-      "bytes": 1997
+      "sha256": "c57e8807758baac5c7abab9619c3f22fe01cf57e9f6c8a15af793a9cc9177db2",
+      "bytes": 3475
     },
     {
       "path": "shared/model-owners.json",

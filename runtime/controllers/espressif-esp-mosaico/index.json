@@ -30,12 +30,14 @@
     {
       "title": "官方外壳与按键 3MF · MakerWorld Exclusive License",
       "url": "https://mosaico.ai/api/v1/files/attachments/1/9734120a8783.3mf",
-      "checkedAt": "2026-11-15"
+      "checkedAt": "2026-11-15",
+      "id": "official-enclosure-3mf"
     },
     {
       "title": "Espressif ESP-Mosaico CoreBoard V1.2 hardware guide",
       "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/en/esp-mosaico/user_guide.rst",
-      "checkedAt": "2026-11-14"
+      "checkedAt": "2026-11-14",
+      "id": "guide-v12"
     },
     {
       "title": "H0216F002AMT004-1 V1 display specification",
@@ -51,6 +53,36 @@
       "title": "Official ESP-Mosaico FAQ",
       "url": "https://mosaico.ai/en/faq",
       "checkedAt": "2026-11-14"
+    },
+    {
+      "id": "back",
+      "title": "back.png",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-back.png",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "id": "base-back",
+      "title": "base-back.png",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-baseboard-back.png",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "id": "core-front",
+      "title": "core-front.png",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-coreboard-front.png",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "core-back",
+      "title": "esp-mosaico-v1.2-coreboard-back.png",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-coreboard-back.png",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "base-front",
+      "title": "esp-mosaico-v1.2-baseboard-front.png",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-baseboard-front.png",
+      "checkedAt": "2026-12-02"
     }
   ],
   "model": {

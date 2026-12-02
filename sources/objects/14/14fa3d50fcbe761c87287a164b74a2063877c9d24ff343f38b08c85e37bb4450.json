@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "productId": "espressif-esp-mosaico",
+  "status": "conditional-photo-visible-housing-correction-not-mating-calibration",
+  "sourcePhoto": {
+    "sourceId": "base-front",
+    "sha256": "30c08bace0355cc6153e91133a70ceeed04ce7811898f27d7677dd0eeed1594f",
+    "pixels": [
+      927,
+      619
+    ]
+  },
+  "registration": {
+    "matrix": [
+      0.08458878181291295,
+      1.9858364497199624e-18,
+      -39.36197868052575,
+      -3.963833108692437e-18,
+      -0.08376312379757245,
+      29.51212422387518,
+      -2.683739275128949e-19,
+      2.657543711177037e-19,
+      1
+    ],
+    "units": "mm",
+    "method": "Existing source04 conditional2.54mm coplanar solder-grid and four common mounting-datum assumption; not manufacturer boardCAD."
+  },
+  "features": [
+    {
+      "id": "module-left",
+      "sign": -1,
+      "outerX": 206.5,
+      "innerX": 277.5,
+      "yRange": [
+        208,
+        508
+      ],
+      "manualEdgeHalfRangePx": 1.5,
+      "photoInnerBoundaryModelXmm": -15.88859172744241,
+      "photoOuterBoundaryModelXmm": -21.894395236159227,
+      "mouthXmmUnchanged": -21.95,
+      "beforeDepthMm": 4,
+      "afterDepthMm": 6.2,
+      "beforeRearXmm": -17.95,
+      "afterRearXmm": -15.75,
+      "beforeRearResidualMm": 2.061408272557589,
+      "afterRearResidualMm": 0.13859172744241022,
+      "conditionalDepthFromFixedMouthMm": 6.061408272557589
+    },
+    {
+      "id": "module-right",
+      "sign": 1,
+      "outerX": 720.5,
+      "innerX": 650.5,
+      "yRange": [
+        208,
+        508
+      ],
+      "manualEdgeHalfRangePx": 1.5,
+      "photoInnerBoundaryModelXmm": 15.663023888774122,
+      "photoOuterBoundaryModelXmm": 21.58423861567803,
+      "mouthXmmUnchanged": 21.95,
+      "beforeDepthMm": 4,
+      "afterDepthMm": 6.2,
+      "beforeRearXmm": 17.95,
+      "afterRearXmm": 15.75,
+      "beforeRearResidualMm": 2.2869761112258775,
+      "afterRearResidualMm": 0.08697611122587823,
+      "conditionalDepthFromFixedMouthMm": 6.2869761112258775
+    }
+  ],
+  "chosenSharedDepthMm": 6.2,
+  "declaredDepthUncertaintyMm": 0.5,
+  "uncertaintyBasis": "Manual inner-boundary edge range±1.5px (~.127mm) plus photo/grid and source-to-shell assembly registration assumptions.±.5mm is a visual reconstruction bound, not manufacturer tolerance.",
+  "originalFrontMouthPlanesAndNormalsUnchanged": true,
+  "seriesDrawingConflict": {
+    "sourceId": "header-series-drawing",
+    "sha256": "9aaf464aa81271f10be0ff7ae8dce64d20964e03e05e67b2758d779f11cd3dba",
+    "manufacturer": "Ckmtw",
+    "title": "220R-2*XP H=8.5mm",
+    "drawingDate": "2009-05-19",
+    "revision": "A",
+    "nominalBodyDepthMm": 8.5,
+    "bodyDepthToleranceMm": 0.15,
+    "nominalBodyHeightMm": 5,
+    "bodyHeightToleranceMm": 0.15,
+    "nominal20PinBodyLengthMm": 25.9,
+    "bodyLengthToleranceMm": 0.3,
+    "pitchMm": 2.54,
+    "PCBdrillMm": 1.02,
+    "PCBdrillToleranceMm": 0.05,
+    "decision": "Exact supplier listing links the generic series sheet. Its8.5mm projected body is not compatible with the source-registered same-SKU visible black housing rear. No height/lead/pin1/3Dpose transplant; keep conflict explicit."
+  },
+  "unchanged": [
+    "All6retained part records including5manufacturer-CAD parts/23732source triangles; geometry.bin unchanged",
+    "All641derivedIDs/count",
+    "Both20-cavity face grids/rotations/positions/width/height",
+    "Four graph interfaces and original logical pins",
+    "Existingbackpads anchor and28samples",
+    "All display/cover/framebuffer geometry and inspection grouping",
+    "Electrical/runtime/allowConnections state"
+  ],
+  "beforeModelSha256": "b141fc1e9933098c17f5ddfcd80ade98109d5d8d07aa56bb709a6b6c15007fa1",
+  "geometrySha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
+  "limits": [
+    "No boardCAD or exact installed connector drawing was established.",
+    "The black housing body depth is a visible photo estimate, not the electrical contact insertion depth.",
+    "Internal layers, mating stop, exact pin1 spatial mapping, tolerances and runtime remain unverified."
+  ]
+}
