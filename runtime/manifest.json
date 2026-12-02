@@ -13,6 +13,25 @@
       }
     },
     {
+      "path": "web/platform/assets/espressif-esp-mosaico/PRINT-SOURCES.txt",
+      "addedAfterImport": true,
+      "sha256": "073ea2dac2e85f8c13ae95694f8529e66e03264597e07e03b8cbb8c9344957b2",
+      "bytes": 615,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/PRINT-SOURCES.txt"
+      }
+    },
+    {
       "path": "web/platform/assets/espressif-esp-mosaico/geometry.bin",
       "sha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
       "bytes": 1723680,
@@ -37,8 +56,8 @@
     },
     {
       "path": "web/platform/assets/espressif-esp-mosaico/model.json",
-      "sha256": "c5ffd63d39ef2c31c8564f021d96894df54c2a1bf3f6e6ebd23041ff1cf816a0",
-      "bytes": 38633,
+      "sha256": "e8e10eae564b07068070fc5094e216776ebc4a8e3786bde03b8255c8a2201d47",
+      "bytes": 85894,
       "mode": 420,
       "storage": {
         "module": "espressif-runtime",
@@ -55,8 +74,71 @@
           "receipt": "docs/platform/evidence/ports-espressif-20261201/adoption.json",
           "payloadSha256": "c5ffd63d39ef2c31c8564f021d96894df54c2a1bf3f6e6ebd23041ff1cf816a0",
           "scope": "Model geometry/port/display placement only; physical mating and firmware claims unchanged"
+        },
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/mouth-footprint-plan.json",
+      "addedAfterImport": true,
+      "sha256": "bd5ee8039a7d76c97e26ca6290f335649ff2b6c21f7489ff08e5cf6de82f569c",
+      "bytes": 10123,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/mouth-footprint-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/print-plan.json",
+      "addedAfterImport": true,
+      "sha256": "42983484971b6442db26152ac2ac455e041479f0b863321f278d60e7169de8e0",
+      "bytes": 3492,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/print-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/rear-brand-print.png",
+      "addedAfterImport": true,
+      "sha256": "93759e774fee6ab7a8472ab5694d98d1e13b95d67b399140aa3e05e87857a628",
+      "bytes": 19441,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "objects/93/93759e774fee6ab7a8472ab5694d98d1e13b95d67b399140aa3e05e87857a628.png"
+      }
     },
     {
       "path": "web/platform/assets/espressif-esp-mosaico/rear-brand.svg",
@@ -79,6 +161,63 @@
       }
     },
     {
+      "path": "web/platform/assets/espressif-esp-mosaico/rear-qr-sample.png",
+      "addedAfterImport": true,
+      "sha256": "b0dcfee0ebc60cc127f88b312dcdf584659ccb6f8496b0372116fe5d922d919a",
+      "bytes": 32020,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "objects/b0/b0dcfee0ebc60cc127f88b312dcdf584659ccb6f8496b0372116fe5d922d919a.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/side-h1-legends.svg",
+      "addedAfterImport": true,
+      "sha256": "aba76576e3eabe162cb06fc4e97ee6fd65c1899c2c27652ef55f75920fa9ac09",
+      "bytes": 3189,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/side-h1-legends.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/side-h2-legends.svg",
+      "addedAfterImport": true,
+      "sha256": "04df51f0632dc3741429304d62f6025cb240f0ec28380a2419b2ed269a1cba7d",
+      "bytes": 3997,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "espressif-runtime",
+        "path": "models/espressif-esp-mosaico/side-h2-legends.svg"
+      }
+    },
+    {
       "path": "web/platform/assets/espressif-esp-mosaico/source-manifest.json",
       "sha256": "e49c0bd5eac82c8408fbd4f3ad1e4818ee29bcb6d2d55d01b0e92141516946df",
       "bytes": 2186,
@@ -90,13 +229,26 @@
     },
     {
       "path": "web/platform/knowledge/espressif-esp-mosaico.json",
-      "sha256": "92f66e57a328d78ea90ae74ac01e32a3657bb9cd67bc69050eefd7d8cd8b4f13",
-      "bytes": 30941,
+      "sha256": "d79b65e98730c574ab8e84517e03d80ed07052c36dc2ec8147731562ef57f281",
+      "bytes": 45320,
       "mode": 420,
       "storage": {
         "module": "espressif-runtime",
         "path": "knowledge/espressif-esp-mosaico.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "92f66e57a328d78ea90ae74ac01e32a3657bb9cd67bc69050eefd7d8cd8b4f13",
+        "bytes": 30941,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     }
   ],
   "dependencies": [],

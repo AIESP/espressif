@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "guide-v12"
   ],
-  "updatedAt": "2026-11-14T16:21:11Z",
+  "updatedAt": "2026-12-01T23:27:05.597334Z",
   "hardwareRevision": "CoreBoard V1.2 / BaseBoard V1.2",
   "identity": {
     "manufacturer": "Espressif",
@@ -349,6 +349,308 @@
         "official-vibe-recovery"
       ],
       "notes": "与完整 Hello + Vibe 恢复镜像分开；本站默认选此可直连恢复包，不改变 Hello 的原始身份。"
+    },
+    {
+      "id": "display-stack-source",
+      "label": "显示模组层叠尺寸",
+      "value": {
+        "model": "H0216F002AMT004-1 V1",
+        "coverGlassMm": [
+          43.3,
+          43.3,
+          0.7
+        ],
+        "LCMmm": [
+          40.29,
+          41.09,
+          0.8
+        ],
+        "OCAMm": 0.18,
+        "totalThicknessMm": 1.68,
+        "totalToleranceMm": 0.15,
+        "viewingAreaMm": [
+          38.99,
+          38.99
+        ],
+        "activeAreaMm": [
+          38.39,
+          38.39
+        ]
+      },
+      "basis": "official",
+      "sourceIds": [
+        "display"
+      ],
+      "notes": "固定规格书第3/5页的模组外形与层叠；TP viewing area不是感应全范围或原始触控标定。"
+    },
+    {
+      "id": "display-contour-reconstruction",
+      "label": "显示轮廓名义重建",
+      "value": {
+        "AAcornerRadiusMm": 5.6,
+        "AAfitRangeMm": [
+          5.548,
+          5.672
+        ],
+        "AAfitMaxResidualMm": 0.291,
+        "VAcornerradiusMm": 5.9,
+        "LCMoutline": "Fixed PDFp5 projected 248-point outline, normalized40.29x41.09"
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "display"
+      ],
+      "notes": "AA来自规格书矢量像素阶梯轮廓的圆角拟合，R5.6±.3为显示重建而非厂家公差；LCM保留图中上下不对称角。全480x480 UV仍按AA38.39映射。",
+      "method": "固定PDF第5页pdftocairo矢量轮廓提取，AA1187点以官方宽38.39mm定标，分象限拟合圆；LCM248点按官方OD归一；不以渲染遮挡倒推来源轮廓。",
+      "uncertainty": "名义可视重建；不代表厂家制造公差、TP实际感应边界或硬件原始标定。"
+    },
+    {
+      "id": "display-visual-depth-registration",
+      "label": "显示与真实盖板的模型注册",
+      "value": {
+        "CGZmm": [
+          4.75,
+          5.45
+        ],
+        "LCMZmm": [
+          3.77,
+          4.57
+        ],
+        "AAPresentationZmm": 4.59,
+        "nominalInkZmm": [
+          4.75,
+          4.77
+        ],
+        "opticalOpacityVisualEstimate": 0.08
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "display",
+        "official-enclosure-3mf",
+        "front"
+      ],
+      "notes": "CG沿用现有CAD台阶注册；OCA/LCM名义深度由官方层叠反推；AA+0.02渲染分离、黑印刷厚度/深度与.08透明参数仅可视估算。真实盖板完整保留、机械射线仍首命中CG；封装hull与印刷体积重叠，不认证光学常数、内部OLED发光深度或制造装配。",
+      "method": "保留原CAD玻璃座Z4.74997与CG4.75..5.45，按官方CG.7/OCA.18/LCM.8反推名义模块深度；AA+.02与印刷体积位置均单独披露为显示估算。",
+      "uncertainty": "名义可视重建；不代表厂家制造公差、TP实际感应边界或硬件原始标定。"
+    },
+    {
+      "id": "display-geometric-ui-contact",
+      "label": "盖面到完整AA的UI接触映射",
+      "value": {
+        "physicalContact": "native front-cover CGfront Z5.45",
+        "eligibleUIRegion": "Full source-sized AA projection",
+        "nativeFramebuffer": [
+          480,
+          480
+        ],
+        "touchRuntimePreserved": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "display",
+        "guide-v12",
+        "front"
+      ],
+      "notes": "仅在通用可选注册候选审入后生效：触点来自真实CG首命中，映射到同一host真实screen完整UV，附件屏不可发送host输入。eligible UI区不是TP实际感应全范围/边缘响应或CST9220原始标定；运行夹具回调不冒充guest启动。",
+      "method": "官方完整AA尺寸与正面可见触控显示关联，投影到真实CGfront5.45；输入仍走现有runtime.touch和同host屏身份，仅声明UI坐标几何关系。",
+      "uncertainty": "名义可视重建；不代表厂家制造公差、TP实际感应边界或硬件原始标定。"
+    },
+    {
+      "id": "physical-print-artwork-reconciliation",
+      "label": "侧面印刷来源与版本核对",
+      "value": {
+        "sourceBareBoardRevision": "V1.2",
+        "comparedCells": 40,
+        "mismatchesAfterEndReversalAndColumnReflection": 0,
+        "H1Words": [
+          "CODEC",
+          "UART",
+          "38",
+          "IN",
+          "3V3",
+          "46",
+          "47",
+          "11",
+          "10",
+          "39",
+          "5",
+          "1",
+          "0",
+          "5V",
+          "GND"
+        ],
+        "H2Words": [
+          "GND",
+          "5V",
+          "0",
+          "1",
+          "4",
+          "14",
+          "12",
+          "13",
+          "48",
+          "53",
+          "3V3",
+          "IN",
+          "USB",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "55"
+        ]
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "front",
+        "back",
+        "base-back",
+        "guide-v12"
+      ],
+      "method": "原始裸板V1.2照片明确标V1.2，以7pads定USB端，转正后逐列AI→USB抄录，并枚举倒序/换列4种变换；CODEC/UART/USB合并格依guide核对，保留可见文字而不画隐藏GPIO数值。",
+      "uncertainty": "组装照片和3MF自身没有可读机械Rev；本结论为固定官方照片/裸板/表的字面与布局一致性，不认证当批量产变化、针1或物理插合。",
+      "notes": "低分辨率竖排一度把53/37误读成52/57；转正nearest原图与guide已纠正，不应继续称硬件修订冲突。未修改catalog pins、稳定端口ID或任何执行权限。"
+    },
+    {
+      "id": "physical-print-carrier",
+      "label": "侧面印刷的实际CAD承载",
+      "value": {
+        "rightFloorXmm": 22.152000427,
+        "leftFloorXmm": -22.148002625,
+        "recessYZmm": [
+          [
+            -13.456000328,
+            0.719974995
+          ],
+          [
+            13.484000206,
+            4.249969959
+          ]
+        ],
+        "labelSizeMm": [
+          26.8,
+          3.4
+        ],
+        "labelCenterYZmm": [
+          0.014,
+          2.48497
+        ],
+        "outwardRenderSeparationMm": 0.01
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "official-enclosure-3mf",
+        "front",
+        "back"
+      ],
+      "method": "原shell二进制平面三角统计及30个向内有限射线测承载；采用凹槽floor而非最外壳面，打印与20孔/凹槽边沿避让。",
+      "uncertainty": "CAD硬件Rev未标，原图标定约26.4×3.7和28×3.6与CAD槽26.94×3.53存在至1.2mm差异；CAD优先的名义印刷尺寸，不是制造公差。",
+      "notes": "初始最外面标签悬空约.308/.312mm的真实负例保留；最终承载间距实测.0099974..0099996mm。无原生CAD变形或公共renderer修改。中性格底留为真实载体颜色，不把白塑料假称白纸贴。"
+    },
+    {
+      "id": "rear-sample-print",
+      "label": "背面品牌及样例码印刷",
+      "value": {
+        "brandSizeMm": [
+          21.6,
+          6.2
+        ],
+        "brandCenterMm": [
+          0.3,
+          16.2,
+          -5.415
+        ],
+        "qrSizeMm": [
+          9.4,
+          10
+        ],
+        "qrCenterMm": [
+          -0.4,
+          0.2,
+          -5.415
+        ],
+        "sampleAppearanceOnly": true,
+        "decodedIdentifierPublished": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "back"
+      ],
+      "method": "用源图四颗螺丝中心和保留的±17mm名义基准定平面单应，只采红白墨迹小区域、掩去黑色承载面/阴影；不使用整片PCB照片。",
+      "uncertainty": "平面位置/印刷外形约±.5mm，原PCB/背盖厚度和隐藏结构仍未知；厂商样例QR不表示本机身份或服务绑定。",
+      "notes": "保留原URL/fetchedAt/bytes/SHA和厂商照片/商标权利，不声明新的开放照片许可。无二维码解码、认证、链接行为或设备唯一身份。保留真实焊盘、螺丝、孔、屏及原UNKNOWN内部面。"
+    },
+    {
+      "id": "derived-model-registration-after03",
+      "label": "派生模型与显示代码候选注册",
+      "group": "derived-model-registration",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "display",
+        "front",
+        "back",
+        "base-back",
+        "guide-v12",
+        "official-enclosure-3mf"
+      ],
+      "value": {
+        "status": "candidate-composition-pending-independent-actual-ui-not-production",
+        "modelUrl": "./assets/espressif-esp-mosaico/model.json",
+        "modelSha256": "e8e10eae564b07068070fc5094e216776ebc4a8e3786bde03b8255c8a2201d47",
+        "modelArtifacts": {
+          "geometry.bin": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
+          "rear-brand.svg": "d1c3aa26623874bc14ffb773631c3d8a60e922b1df9deefc2fefec90b9e9c1ce",
+          "rear-pad-labels.svg": "4915aa99fdab03a7f37680447c9fe4ef21921891d7d71212067a25093994e2ee",
+          "LICENSE-Model.txt": "f3f51087f71179c0037575adbf65b44338f579b767994676d7b92411b1afa9a1",
+          "source-manifest.json": "e49c0bd5eac82c8408fbd4f3ad1e4818ee29bcb6d2d55d01b0e92141516946df",
+          "model-plan.json": "7fb9f93939e892413dd8331dae2bb35ba3a1feec26f3b4fbcf342fd6f64ae636",
+          "rear-brand-print.png": "93759e774fee6ab7a8472ab5694d98d1e13b95d67b399140aa3e05e87857a628",
+          "print-plan.json": "42983484971b6442db26152ac2ac455e041479f0b863321f278d60e7169de8e0",
+          "PRINT-SOURCES.txt": "073ea2dac2e85f8c13ae95694f8529e66e03264597e07e03b8cbb8c9344957b2",
+          "rear-qr-sample.png": "b0dcfee0ebc60cc127f88b312dcdf584659ccb6f8496b0372116fe5d922d919a",
+          "side-h2-legends.svg": "04df51f0632dc3741429304d62f6025cb240f0ec28380a2419b2ed269a1cba7d",
+          "side-h1-legends.svg": "aba76576e3eabe162cb06fc4e97ee6fd65c1899c2c27652ef55f75920fa9ac09",
+          "mouth-footprint-plan.json": "bd5ee8039a7d76c97e26ca6290f335649ff2b6c21f7489ff08e5cf6de82f569c"
+        },
+        "rearFootprint": {
+          "anchorId": "back-pads",
+          "carrier": "pcb-base",
+          "samples": 28,
+          "planSha256": "bd5ee8039a7d76c97e26ca6290f335649ff2b6c21f7489ff08e5cf6de82f569c",
+          "basis": "Exact rendered face corners of the existing photo-estimated7pads; no new manufactured measurement."
+        },
+        "proposedRendererBindings": {
+          "web/platform/app.js": "b2571cc7594b5b1ae54f882a95a64245d119bac2c9a0276b4f82840d290626de",
+          "web/platform/assembly-preview.js": "254f4815026d17e3d00d2d6aa6253d6735ee5816943392143b31387b44dc7028",
+          "web/platform/scene-view.js": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917",
+          "web/platform/viewer-layout.css": "4b3dd175841e7be3acb9a9bfff566669a68435ac6fa9c5f68b95b0bf53e0cfe6",
+          "web/platform/viewer-layout.js": "cf0a9a32eb942b193e8d22a0d0d2159ba44e0aa758ce5853f4da431aefaeca3b",
+          "web/platform/manufacturer-model.js": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+          "web/platform/display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+          "web/platform/display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138"
+        },
+        "supersedes": {
+          "modelSha256": "a5c531f52844197137d29091d0a61efbf52e7b8b6e46f5fa9b1f5c87b9c2d123",
+          "printAfter02FreezeSha256": "7187d35bf5b5da3d421c881c12e7bedadbd703124f74bca267a5379caaa8bf36",
+          "historicalTestedRendererBindings": {
+            "web/platform/manufacturer-model.js": "72f4b3ebe5d41c23892d56d9e462c60d6c4553e96253639d426a99658291de62",
+            "web/platform/scene-view.js": "adc6b8b5147762a7038f31aff14733b9de59881a8d50505455cbd5947cdfe543",
+            "web/platform/display-optics.js": "bc8eb605516f133fd3c3890ef381d27d77ea1ea04ae505115d80a941fb405e5a",
+            "web/platform/display-contact.js": "4e0f0bdc180a653effe609d1dcdba8be075baa888406997e50f87a0174f37138"
+          },
+          "reason": "Source03 adds only explicit28rear observation bounds; genericHUD composition changes software bindings. Old display/contact/print measurements remain historical evidence, not rerun on the new hash."
+        },
+        "validationBoundaries": {
+          "source03NumericArtifactClosure": "passed-in-independent-data-packet",
+          "hudOrdinaryDiagnostic": "c5+same28 fixture passed; distinct from rich after02/03 combined optics/contact model",
+          "finalCombinedOrdinaryUi": "pending",
+          "guestFirmwareOrHardwareCalibration": "not-expanded"
+        }
+      },
+      "method": "以已冻结的显示/印刷模型及source03原有焊盘面边界为派生输入，逐实际文件散列绑定预定光学/接触/原生材质偏移/HUD组合；不将本地注册或代码散列说成厂家声明。",
+      "uncertainty": "沿用照片尺寸与名义层叠估算；28点仅为当前模型可见焊盘面边界，不是针1、插合或制造公差。最终组合的普通工作台UI/输入独立验收尚待完成。",
+      "notes": "仅新增派生版本注册。保留原厂家facts、raw来源URL/字节散列/抓取UTC、旧负例和runtime.touch支持；不授权新的输入/附件路由或guest能力。前after02计划的a5c与旧代码绑定作为历史被本候选版本替代，并未从历史证据中删除。"
     }
   ],
   "revisions": [
@@ -795,6 +1097,9 @@
     "官方照片仅用于技术比对，不重新授权；网页没有授予照片再发布许可，本轮保留远程链接与hash。",
     "官方完整恢复镜像含 Hello 0.1.3 + Vibe Mode 0.3.0；默认改用可由浏览器直连的官方 Vibe Mode 0.3.0 分段恢复包，后者不含 Hello 应用。Mosaico-Claw 在 FAQ 作为出厂应用另列。",
     "UIFlow调查：未找到ESP-Mosaico官方专用目标；小智v2.6.0有精确型号的完整ZIP，固定内部镜像hash并以trial收录。恢复导入后已启动至Wi-Fi配置模式；显示文字有裁切，SoftAP、联网和完整语音未验证。",
-    "模型主壳和两组按键采用官方 3MF 原装配几何，保留 MakerWorld Exclusive License；屏幕及电子层另有来源，内部 PCB 等缺件仍单独标识来源和 UNKNOWN，不把壳体 CAD 误称完整设备 CAD。"
+    "模型主壳和两组按键采用官方 3MF 原装配几何，保留 MakerWorld Exclusive License；屏幕及电子层另有来源，内部 PCB 等缺件仍单独标识来源和 UNKNOWN，不把壳体 CAD 误称完整设备 CAD。",
+    "显示after-01阶段的记录：本独立后补仅修正显示层叠、来源轮廓及可选几何UI接触注册；原生CAD/接口/源材料不变。side端口丝印和背面QR/logo细节仍待独立可视补充，不将此包单独计为整机视觉闭合。",
+    "显示9707之后的独立after-02补齐来源核对后的侧印与红白品牌/厂商样例QR，屏/接触注册/原native几何及执行权限不变。普通configured小视口的idle HTML提示遮rear pads仍为独立共享HUD问题，不能以ray/NDC通过冒充像素无遮挡。",
+    "after-03注册的是source03模型与预定共享代码组合，未修改原厂家事实或抓取时间。after-02所记idle提示遮挡是当时保留的真实负例；独立通用HUD已在c5+同28点诊断模型通过，完整显示/接触/印刷模型与组合代码的最终ordinary UI验收仍pending，不借用旧GPU结果升级为已发布。"
   ]
 }

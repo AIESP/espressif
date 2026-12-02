@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "productId": "espressif-esp-mosaico",
+  "status": "private-display-visual-candidate-not-runtime-or-manufacturing-certification",
+  "sourceModelSha256": "c5ffd63d39ef2c31c8564f021d96894df54c2a1bf3f6e6ebd23041ff1cf816a0",
+  "sourceGeometrySha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
+  "sourceIds": [
+    "display",
+    "guide-v12",
+    "front",
+    "official-enclosure-3mf"
+  ],
+  "nominalStackMm": {
+    "CG": [
+      4.75,
+      5.45
+    ],
+    "OCAgap": [
+      4.57,
+      4.75
+    ],
+    "LCM": [
+      3.77,
+      4.57
+    ],
+    "fullAAPresentationZ": 4.59,
+    "renderSeparationMm": 0.02,
+    "nominalBlackPrint": [
+      4.75,
+      4.77
+    ]
+  },
+  "screen": {
+    "sizeMm": [
+      38.39,
+      38.39
+    ],
+    "centerMm": [
+      0,
+      0,
+      4.59
+    ],
+    "cornerRadiusMm": 5.6,
+    "nativeFramebuffer": [
+      480,
+      480
+    ],
+    "shape": "rounded-rectangle-not-circle",
+    "uv": "Complete AA size; rounded corners remove geometry only, no pixel rearrangement."
+  },
+  "contact": "Genuine native CG front at5.45; eligible fullUIAA projection only. Sensor full extent/calibration unknown. runtime.touch=true preserved.",
+  "sourceTrianglesAndPorts": "All original parts geometry/binary, connectorAnchors and connector-derived parts unchanged.",
+  "estimates": {
+    "cornerRadiiMm": {
+      "AA": 5.6,
+      "VA": 5.9,
+      "LCM": "source-pdf-outline",
+      "CG": 5
+    },
+    "radiusUncertaintyMm": 0.3,
+    "printThicknessMm": 0.02,
+    "opticalOpacity": 0.08,
+    "neutralCoverTint": "#f4f4f4",
+    "sourceNominalAlignment": "AA/CG centred, LCM Y-.415 estimated from p5 top offset"
+  },
+  "unknown": [
+    "exact emission plane inside OLED",
+    "TP actual active boundary/edge response/raw calibration",
+    "measured transmission/IOR/refraction/adhesive optical coefficients",
+    "hidden flex/PCB component fits",
+    "full production manufacturing assembly tolerance"
+  ]
+}

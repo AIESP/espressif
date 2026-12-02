@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "status": "private-source-supported-physical-printing-after-02",
+  "beforeModelSha256": "9707eb6105441a2f2232e4a763b94b37e8a608378fc7e008ab516d5f03e1f93a",
+  "displayPlanUnchangedSha256": "7fb9f93939e892413dd8331dae2bb35ba3a1feec26f3b4fbcf342fd6f64ae636",
+  "sourceCalibration": "printing-calibration.json",
+  "sourceReconciliation": "source-label-reconciliation.json",
+  "crops": [
+    {
+      "texture": "rear-qr-sample.png",
+      "source": "back",
+      "sourcePhotoSha256": "44a5b22579d7c8b31fc5f5571859e3a86e881f5fc678341d851198853c7beb8e",
+      "sourcePlaneUVBoundsMm": [
+        -4.3,
+        -4.8,
+        5.1,
+        5.2
+      ],
+      "outputPixels": [
+        512,
+        512
+      ],
+      "foregroundPixelsAtAlphaTest": 111806,
+      "method": "Rear plane homography from four source screw centres at nominal±17mm. Sample only actual white/red printed ink; neutral carrier/shadows alpha-masked, no full-panel photo, screw/pad/metal pixels. No QR decoding or device identity binding.",
+      "labelSizeMm": [
+        9.399999999999999,
+        10.0
+      ],
+      "labelCenterWorldMm": [
+        -0.3999999999999999,
+        0.20000000000000018,
+        -5.415
+      ]
+    },
+    {
+      "texture": "rear-brand-print.png",
+      "source": "back",
+      "sourcePhotoSha256": "44a5b22579d7c8b31fc5f5571859e3a86e881f5fc678341d851198853c7beb8e",
+      "sourcePlaneUVBoundsMm": [
+        -11.1,
+        13.1,
+        10.5,
+        19.3
+      ],
+      "outputPixels": [
+        1024,
+        294
+      ],
+      "foregroundPixelsAtAlphaTest": 56925,
+      "method": "Rear plane homography from four source screw centres at nominal±17mm. Sample only actual white/red printed ink; neutral carrier/shadows alpha-masked, no full-panel photo, screw/pad/metal pixels. No QR decoding or device identity binding.",
+      "labelSizeMm": [
+        21.6,
+        6.200000000000001
+      ],
+      "labelCenterWorldMm": [
+        0.2999999999999998,
+        16.2,
+        -5.415
+      ]
+    }
+  ],
+  "sideCADRecess": {
+    "planesXmm": [
+      22.152000427,
+      -22.148002625
+    ],
+    "YboundsMm": [
+      -13.456000328,
+      13.484000206
+    ],
+    "ZboundsMm": [
+      0.719974995,
+      4.249969959
+    ],
+    "labelInsetMm": 0.01,
+    "photoFootprintDifferenceLimitMm": 1.2
+  },
+  "sideFootprints": [
+    {
+      "id": "side-h1-legends",
+      "sizeMm": [
+        26.8,
+        3.4
+      ],
+      "centerMm": [
+        22.162,
+        0.014,
+        2.48497
+      ],
+      "rotation": [
+        1.5707963267948966,
+        1.5707963267948966,
+        0
+      ]
+    },
+    {
+      "id": "side-h2-legends",
+      "sizeMm": [
+        26.8,
+        3.4
+      ],
+      "centerMm": [
+        -22.158,
+        0.014,
+        2.48497
+      ],
+      "rotation": [
+        -1.5707963267948966,
+        -1.5707963267948966,
+        0
+      ]
+    }
+  ],
+  "preserved": "All native binary/parts, connectors/anchors, display/optics/contact metadata and runtime.touch; inspection only adds printed labels to existing actual carriers.",
+  "limits": [
+    "source planar registration ±.4 side/±.5rear mm, not manufacturing tolerance",
+    "neutral side cells are carrier colour; white substrate/sticker material not proven",
+    "QR sample appearance not identity, decoded identifier, authentication or scan service",
+    "original 3MF revision unspecified; old-read52/57 hypothesis resolved by rotated actualV1.2 source reading53/37"
+  ],
+  "rights": "PRINT-SOURCES.txt"
+}

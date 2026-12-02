@@ -1,0 +1,4 @@
+Manufacturer-source printing review candidate.
+Source: official Espressif ESP-Mosaico V1.2 assembled front/back and BaseBoard back photos, unchanged fixed public URLs/hash/original fetch UTC in model.provenance.sources and printing source receipt.
+Brand/QR photo-derived ink and trademarks retain original rights; no explicit new open redistribution licence was found or claimed. QR is sample visual printing only, no local device identity or authentication capability, contents not decoded.
+Native geometry/original MakerWorld licence unchanged. This private candidate requires publication/privacy/licence review.

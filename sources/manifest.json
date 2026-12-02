@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
   "id": "espressif-sources",
-  "files": [],
+  "files": [
+    {
+      "path": "web/platform/assets/espressif-esp-mosaico/model-plan.json",
+      "addedAfterImport": true,
+      "sha256": "7fb9f93939e892413dd8331dae2bb35ba3a1feec26f3b4fbcf342fd6f64ae636",
+      "bytes": 1970,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "espressif-sources",
+        "path": "models/espressif-esp-mosaico/model-plan.json"
+      }
+    }
+  ],
   "dependencies": [],
   "metadataFiles": [
     {
