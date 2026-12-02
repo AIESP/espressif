@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "guide-v12"
   ],
-  "updatedAt": "2026-12-01T23:27:05.597334Z",
+  "updatedAt": "2026-12-02T04:40:14.626762Z",
   "hardwareRevision": "CoreBoard V1.2 / BaseBoard V1.2",
   "identity": {
     "manufacturer": "Espressif",
@@ -651,6 +651,150 @@
       "method": "以已冻结的显示/印刷模型及source03原有焊盘面边界为派生输入，逐实际文件散列绑定预定光学/接触/原生材质偏移/HUD组合；不将本地注册或代码散列说成厂家声明。",
       "uncertainty": "沿用照片尺寸与名义层叠估算；28点仅为当前模型可见焊盘面边界，不是针1、插合或制造公差。最终组合的普通工作台UI/输入独立验收尚待完成。",
       "notes": "仅新增派生版本注册。保留原厂家facts、raw来源URL/字节散列/抓取UTC、旧负例和runtime.touch支持；不授权新的输入/附件路由或guest能力。前after02计划的a5c与旧代码绑定作为历史被本候选版本替代，并未从历史证据中删除。"
+    },
+    {
+      "id": "source-visible-pcb-reconstruction-after04",
+      "label": "官方照片可见板形与器件重建",
+      "group": "derived-model-registration",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "core-front",
+        "core-back",
+        "base-front",
+        "base-back",
+        "guide-v12",
+        "schematic-core",
+        "schematic-base",
+        "official-enclosure-3mf"
+      ],
+      "value": {
+        "modelSha256": "b141fc1e9933098c17f5ddfcd80ade98109d5d8d07aa56bb709a6b6c15007fa1",
+        "status": "private-candidate-pending-independent-integration",
+        "newVisibleModelParts": 619,
+        "visibleSourceFootprints": 32,
+        "anonymousPassiveFootprints": 53,
+        "countScope": "Modelpartcount includes contacts/legs/plating/ink, not BOM hardwarecomponentcount",
+        "coreBoard": "Source-shaped blackPCB, retained nominal1mm thickness and stablecarrier; visibleSoC/storage/antenna/displayconnector/sensor bodies and anonymoussmallpackages.",
+        "baseBoard": "Source-shaped blackPCB, speaker/pouchbattery/BTB/cablehousings/solderends and only source-visible wiresegments.",
+        "UNKNOWNRetained": true,
+        "visualRevisionTarget": {
+          "coreBoard": "V1.2",
+          "baseBoard": "V1.2/Baseboard-A goldprint source",
+          "enclosureCAD": "Unmarked revision, original3MF unchanged",
+          "assembledRedQR": "Referencevariant only; notdefaultV1.2ink"
+        },
+        "referenceVariantSha256": "e27123bca06dcc4b4a7829c03d3508c7cb763861b2edfea3d8eb23f4fa674ba9",
+        "exactFactoryPcbCADAvailable": false,
+        "nativeBinarySha256": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
+        "visiblePlanSha256": "f8a75a22e207c7387b8f041b6f410caaae2050c7270c5e94726977128e309bca",
+        "sourceLedgerSha256": "f411faf0aebda744a1f6e1e2d4fedd007a4ea89e6851af0ab199e550f9326969"
+      },
+      "method": "以固定V1.2正背板图手工记录器件像素轮廓，以两轴2.54mm焊孔条件尺度和四安装孔共同基准作平面注册；所有原生CAD、显示/CG/接触映射与既有外部控制不变。独立可见立体件不以整片照片压平。",
+      "uncertainty": "板厚仍沿用名义1mm；XY绝对注册约±0.7mm，手工边界与器件高度另列估算。未取得板级CAD、隐藏BOM、精确连接器公差或制造装配，不用别产品CAD替代。",
+      "notes": "V1.2默认背面采用goldPCB印刷；未标Rev组装图的旧red/QR派生墨层退役为reference-only JSON，保留全部原SHA/来源，不凭空新增后盖来遮PCB/孔。可见器件已按源图补建；功能对应不清的小封装保持匿名，不从原理图猜PCB位置。BTB型号字符串H4.5/H1.0仅作名义高度推断；新内层开关/铜点/导线外观不增加输入面、pin1绑定或电气路由。"
+    },
+    {
+      "id": "source-rear-pad-registration-after04",
+      "label": "背面七触点的来源位置与外形校正",
+      "group": "derived-model-registration",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "base-back",
+        "back",
+        "guide-v12"
+      ],
+      "value": {
+        "padCount": 7,
+        "faceCornerSamples": 28,
+        "priorModelSha256": "e8e10eae564b07068070fc5094e216776ebc4a8e3786bde03b8255c8a2201d47",
+        "priorMarkerClaim": "Seven existing modelpad solids and28bbox corners only; not manufacturerphysicalpositioncalibration.",
+        "newModelSha256": "b141fc1e9933098c17f5ddfcd80ade98109d5d8d07aa56bb709a6b6c15007fa1",
+        "conditionalPhotoToWorldXY": [
+          -0.07752500045066556,
+          0,
+          22.295473101589334,
+          0,
+          -0.07914625870636767,
+          21.81383146036915,
+          0,
+          0,
+          1
+        ],
+        "beforeRowYmm": -12,
+        "bboxRegisteredRowYmm": -15.226617614210918,
+        "anchorCarrier": "pcb-base",
+        "anchorLocalMm": [
+          -0.07048952842768053,
+          -15.226617614210918,
+          -0.58
+        ],
+        "outwardNormal": [
+          0,
+          0,
+          -1
+        ],
+        "samplePlanSha256": "86d1a270f5dbbdffa943e3056a80e2cea3178774dc85ab718d4cb2de4760313e",
+        "electricalPinArrayAndStablePortIdChanged": false
+      },
+      "method": "先独立测40个焊孔中心及2.54mm条件节距，再提取七块金色触点像素边界；后视图X反向，按几何空间顺序保留七个稳定实体ID并重新计算28个实际Float32面角点。",
+      "uncertainty": "条件尺度不等于PCB CAD或绝对相机标定。早期亮区中心诊断约−3.13mm Y残差，当前金色bbox中心估计约−3.23mm；差异来自边界与中心测法并在原诊断中保留。Z和金属厚度仍沿用名义值，不认证pogo插合或针1。",
+      "notes": "仅下一批候选；当前43资料未原地改动。旧GPIO/pin数组、名称顺序、端口ID和权限均原样；几何序号不能当作电气针序。四颗后侧紧固件和触点字样同步按新照片基准注册，原渲染/制造未知独立保留。"
+    },
+    {
+      "id": "derived-model-binding-after04",
+      "label": "后续可见板与端口校正候选绑定",
+      "group": "derived-model-registration",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "core-front",
+        "core-back",
+        "base-front",
+        "base-back",
+        "guide-v12"
+      ],
+      "value": {
+        "modelSha256": "b141fc1e9933098c17f5ddfcd80ade98109d5d8d07aa56bb709a6b6c15007fa1",
+        "supersedesModelSha256": "e8e10eae564b07068070fc5094e216776ebc4a8e3786bde03b8255c8a2201d47",
+        "modelArtifacts": {
+          "geometry.bin": "6e82682e18042a26051a9bef10ffa8f65fc4072fb91b3f27d1bda96aa4534338",
+          "rear-brand.svg": "d1c3aa26623874bc14ffb773631c3d8a60e922b1df9deefc2fefec90b9e9c1ce",
+          "rear-pad-labels.svg": "4915aa99fdab03a7f37680447c9fe4ef21921891d7d71212067a25093994e2ee",
+          "LICENSE-Model.txt": "f3f51087f71179c0037575adbf65b44338f579b767994676d7b92411b1afa9a1",
+          "source-manifest.json": "e49c0bd5eac82c8408fbd4f3ad1e4818ee29bcb6d2d55d01b0e92141516946df",
+          "model-plan.json": "7fb9f93939e892413dd8331dae2bb35ba3a1feec26f3b4fbcf342fd6f64ae636",
+          "rear-brand-print.png": "93759e774fee6ab7a8472ab5694d98d1e13b95d67b399140aa3e05e87857a628",
+          "print-plan.json": "42983484971b6442db26152ac2ac455e041479f0b863321f278d60e7169de8e0",
+          "PRINT-SOURCES.txt": "073ea2dac2e85f8c13ae95694f8529e66e03264597e07e03b8cbb8c9344957b2",
+          "rear-qr-sample.png": "b0dcfee0ebc60cc127f88b312dcdf584659ccb6f8496b0372116fe5d922d919a",
+          "side-h2-legends.svg": "04df51f0632dc3741429304d62f6025cb240f0ec28380a2419b2ed269a1cba7d",
+          "side-h1-legends.svg": "aba76576e3eabe162cb06fc4e97ee6fd65c1899c2c27652ef55f75920fa9ac09",
+          "mouth-footprint-plan.json": "86d1a270f5dbbdffa943e3056a80e2cea3178774dc85ab718d4cb2de4760313e",
+          "assembled-rear-reference-variant.json": "e27123bca06dcc4b4a7829c03d3508c7cb763861b2edfea3d8eb23f4fa674ba9",
+          "v12-baseboard-brand-gold.png": "cdc7e64e9a039629307af5dd0a5633eccc92a49e89373a1277f2469597c712a3",
+          "v12-baseboard-emblems-gold.png": "2ffa30cd4fdaa85ce38706ea2ef55fc4267a879f1792600f719d01638d8cfb31",
+          "v12-baseboard-revision-gold.png": "3c0eda3e725090987912bcc87d8f6990cce1330ba89c0bddc7d0d52fe05668c5",
+          "v12-baseboard-legend-0.png": "0b249c9b1971f7bbda638b1b5d60d7ee4e4ac37306bf51b2affd9352da52c175",
+          "v12-baseboard-legend-1.png": "e4209033a5fb7fc9bdb0476486490ac1b0a410dac7f4cd5559c41393a53d2166",
+          "v12-baseboard-legend-2.png": "9cebe1761cbb28f76cb8fa7d0359c0b47b28ff752205a0c0b85fa16ebf4f5941",
+          "v12-baseboard-legend-3.png": "b2590c2a5224674f12f024207223f3c0620493200b4d827d9fc770fa576d8d33",
+          "v12-baseboard-pad-labels.svg": "d35fa90321e12c87aed3bb17d64b1f3698987a23dbe5450017a920e733a1cdcb",
+          "coreboard-source-name.svg": "c359f6f627334c8ae92688e4a9f5e411d03b3b78e0446fea8c8e522513d761a4",
+          "battery-source-label.svg": "b5ccf6bf8c517398bd0c0590352493e8fec5001f36537064767c23ccc7808b8d",
+          "visible-pcb-plan.json": "f8a75a22e207c7387b8f041b6f410caaae2050c7270c5e94726977128e309bca",
+          "VISIBLE-PCB-SOURCES.txt": "0e9e65374daf94e414e7e8a91e8307099c636d0ec41ecd931d0b83f2975229a3"
+        },
+        "rendererBindings": {
+          "web/platform/manufacturer-model.js": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+          "web/platform/scene-view.js": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917"
+        },
+        "mainBaseline": "e6977a60a28c5e2273d4c8bd27ea0b618b6bb609",
+        "runtimeTouchPreserved": true,
+        "integrationAcceptance": "pending",
+        "firmwareExecution": "not-expanded"
+      },
+      "method": "在已发布e697对应单SKU字节基线之上生成私有payload；前置散列、差量和独立复现实验记录与旧冻结包分开。",
+      "uncertainty": "仅说明本地派生资料身份，不代表此候选已进入发布、制造校准或完整固件支持。",
+      "notes": "保留source03/print02旧模型和旧测试身份为历史；不将旧GPU截图换成新模型hash，不覆盖共享renderer。"
     }
   ],
   "revisions": [
@@ -995,6 +1139,36 @@
         "commit": "c5688aec14fa943ecd3813338cf9b7030dc03734"
       },
       "notes": "Actual Pages-origin fetch returned 200; original manifest identifies recovery and initial vibe_mode partition. Four remote segments, no Hello application."
+    },
+    {
+      "id": "core-back",
+      "title": "esp-mosaico-v1.2-coreboard-back.png",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-coreboard-back.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-coreboard-back.png",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-02T00:54:13.618102Z",
+      "bytes": 531165,
+      "sha256": "387be44a52a41b598084785afc67972f36b0c6b2ae1d520f5124eb8387349ac9",
+      "mediaType": "image/png",
+      "archiveName": "esp-mosaico-v1.2-coreboard-back.png",
+      "notes": "Pinned same manufacturerV1.2 guide commit. Retained private review input; no photo redistribution license or manufacturing dimensions inferred."
+    },
+    {
+      "id": "base-front",
+      "title": "esp-mosaico-v1.2-baseboard-front.png",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-baseboard-front.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-baseboard-front.png",
+      "httpStatus": 200,
+      "fetchedAt": "2026-12-02T00:54:14.220169Z",
+      "bytes": 510844,
+      "sha256": "30c08bace0355cc6153e91133a70ceeed04ce7811898f27d7677dd0eeed1594f",
+      "mediaType": "image/png",
+      "archiveName": "esp-mosaico-v1.2-baseboard-front.png",
+      "notes": "Pinned same manufacturerV1.2 guide commit. Retained private review input; no photo redistribution license or manufacturing dimensions inferred."
     }
   ],
   "assets": [
@@ -1100,6 +1274,7 @@
     "模型主壳和两组按键采用官方 3MF 原装配几何，保留 MakerWorld Exclusive License；屏幕及电子层另有来源，内部 PCB 等缺件仍单独标识来源和 UNKNOWN，不把壳体 CAD 误称完整设备 CAD。",
     "显示after-01阶段的记录：本独立后补仅修正显示层叠、来源轮廓及可选几何UI接触注册；原生CAD/接口/源材料不变。side端口丝印和背面QR/logo细节仍待独立可视补充，不将此包单独计为整机视觉闭合。",
     "显示9707之后的独立after-02补齐来源核对后的侧印与红白品牌/厂商样例QR，屏/接触注册/原native几何及执行权限不变。普通configured小视口的idle HTML提示遮rear pads仍为独立共享HUD问题，不能以ray/NDC通过冒充像素无遮挡。",
-    "after-03注册的是source03模型与预定共享代码组合，未修改原厂家事实或抓取时间。after-02所记idle提示遮挡是当时保留的真实负例；独立通用HUD已在c5+同28点诊断模型通过，完整显示/接触/印刷模型与组合代码的最终ordinary UI验收仍pending，不借用旧GPU结果升级为已发布。"
+    "after-03注册的是source03模型与预定共享代码组合，未修改原厂家事实或抓取时间。after-02所记idle提示遮挡是当时保留的真实负例；独立通用HUD已在c5+同28点诊断模型通过，完整显示/接触/印刷模型与组合代码的最终ordinary UI验收仍pending，不借用旧GPU结果升级为已发布。",
+    "after04为后续私有可见PCB/器件与七触点来源校正候选；当前e697/current43不变。旧31+注册事实、来源raw/fetchedAt与机械/标定未知保留，新增两张同commit板面原图；未认证隐藏BOM、精确板厚、连接器插合或新运行权限。"
   ]
 }

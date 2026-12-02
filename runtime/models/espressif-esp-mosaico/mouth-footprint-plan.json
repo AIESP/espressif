@@ -1,531 +1,1203 @@
 {
   "schemaVersion": 1,
-  "status": "private-explicit-footprint-data-after02-not-adopted",
-  "beforeModelSha256": "a5c531f52844197137d29091d0a61efbf52e7b8b6e46f5fa9b1f5c87b9c2d123",
-  "sourceIds": [
-    "back",
-    "base-back",
-    "guide-v12"
-  ],
+  "status": "source-conditional-rear-registration-corrective-not-adopted",
+  "beforeModelSha256": "e8e10eae564b07068070fc5094e216776ebc4a8e3786bde03b8255c8a2201d47",
+  "supersedesPlanSha256": "bd5ee8039a7d76c97e26ca6290f335649ff2b6c21f7489ff08e5cf6de82f569c",
+  "sourcePhotoSha256": "81b49b144266d33106b2139573f4e20de3b8eebb38ab34284b50a3be575b8d6f",
+  "photoRegistration": {
+    "status": "source-photo-conditional-corrective-registration-not-manufacturer-CAD",
+    "photoToWorldXY": [
+      -0.07752500045066556,
+      0,
+      22.295473101589334,
+      0,
+      -0.07914625870636767,
+      21.81383146036915,
+      0,
+      0,
+      1
+    ],
+    "scaleXmmPerPx": 0.07752500045066556,
+    "scaleYmmPerPx": 0.07914625870636767,
+    "scaleBasis": "Independent2.54mm same-plane grid axes. Photo planar registration, not deformation of nativeCAD; no factoryPCBthickness/absolutecamera calibration.",
+    "pads": [
+      {
+        "sourceLeftToRightIndex": 0,
+        "sourceGoldBBoxPx": [
+          162,
+          455,
+          200,
+          481
+        ],
+        "sourcePixels": 950,
+        "worldCentreXYmm": [
+          8.263448020018867,
+          -15.226617614210918
+        ],
+        "sourceConditionalSizeXYmm": [
+          2.9459500171252913,
+          2.0578027263655594
+        ]
+      },
+      {
+        "sourceLeftToRightIndex": 1,
+        "sourceGoldBBoxPx": [
+          208,
+          455,
+          234,
+          481
+        ],
+        "sourcePixels": 649,
+        "worldCentreXYmm": [
+          5.162448001992245,
+          -15.226617614210918
+        ],
+        "sourceConditionalSizeXYmm": [
+          2.0156500117173044,
+          2.0578027263655594
+        ]
+      },
+      {
+        "sourceLeftToRightIndex": 2,
+        "sourceGoldBBoxPx": [
+          242,
+          455,
+          268,
+          481
+        ],
+        "sourcePixels": 649,
+        "worldCentreXYmm": [
+          2.5265979866696164,
+          -15.226617614210918
+        ],
+        "sourceConditionalSizeXYmm": [
+          2.0156500117173044,
+          2.0578027263655594
+        ]
+      },
+      {
+        "sourceLeftToRightIndex": 3,
+        "sourceGoldBBoxPx": [
+          275,
+          455,
+          301,
+          481
+        ],
+        "sourcePixels": 569,
+        "worldCentreXYmm": [
+          -0.03172702820234708,
+          -15.226617614210918
+        ],
+        "sourceConditionalSizeXYmm": [
+          2.0156500117173044,
+          2.0578027263655594
+        ]
+      },
+      {
+        "sourceLeftToRightIndex": 4,
+        "sourceGoldBBoxPx": [
+          309,
+          455,
+          335,
+          481
+        ],
+        "sourcePixels": 664,
+        "worldCentreXYmm": [
+          -2.667577043524976,
+          -15.226617614210918
+        ],
+        "sourceConditionalSizeXYmm": [
+          2.0156500117173044,
+          2.0578027263655594
+        ]
+      },
+      {
+        "sourceLeftToRightIndex": 5,
+        "sourceGoldBBoxPx": [
+          343,
+          455,
+          369,
+          481
+        ],
+        "sourcePixels": 668,
+        "worldCentreXYmm": [
+          -5.303427058847605,
+          -15.226617614210918
+        ],
+        "sourceConditionalSizeXYmm": [
+          2.0156500117173044,
+          2.0578027263655594
+        ]
+      },
+      {
+        "sourceLeftToRightIndex": 6,
+        "sourceGoldBBoxPx": [
+          377,
+          455,
+          415,
+          481
+        ],
+        "sourcePixels": 978,
+        "worldCentreXYmm": [
+          -8.404427076874228,
+          -15.226617614210918
+        ],
+        "sourceConditionalSizeXYmm": [
+          2.9459500171252913,
+          2.0578027263655594
+        ]
+      }
+    ],
+    "baseOutlinePixelsManual": [
+      [
+        73,
+        16
+      ],
+      [
+        504,
+        16
+      ],
+      [
+        504,
+        61
+      ],
+      [
+        552,
+        61
+      ],
+      [
+        561,
+        72
+      ],
+      [
+        561,
+        485
+      ],
+      [
+        550,
+        496
+      ],
+      [
+        504,
+        496
+      ],
+      [
+        504,
+        541
+      ],
+      [
+        73,
+        541
+      ],
+      [
+        73,
+        496
+      ],
+      [
+        28,
+        496
+      ],
+      [
+        17,
+        485
+      ],
+      [
+        17,
+        72
+      ],
+      [
+        28,
+        61
+      ],
+      [
+        73,
+        61
+      ]
+    ],
+    "baseOutlineXYmm": [
+      [
+        16.636148068690748,
+        20.54749132106727
+      ],
+      [
+        -16.77712712554611,
+        20.54749132106727
+      ],
+      [
+        -16.77712712554611,
+        16.985909679280724
+      ],
+      [
+        -20.498327147178053,
+        16.985909679280724
+      ],
+      [
+        -21.196052151234046,
+        16.11530083351068
+      ],
+      [
+        -21.196052151234046,
+        -16.572104012219167
+      ],
+      [
+        -20.343277146276723,
+        -17.44271285798921
+      ],
+      [
+        -16.77712712554611,
+        -17.44271285798921
+      ],
+      [
+        -16.77712712554611,
+        -21.004294499775757
+      ],
+      [
+        16.636148068690748,
+        -21.004294499775757
+      ],
+      [
+        16.636148068690748,
+        -17.44271285798921
+      ],
+      [
+        20.1247730889707,
+        -17.44271285798921
+      ],
+      [
+        20.977548093928018,
+        -16.572104012219167
+      ],
+      [
+        20.977548093928018,
+        16.11530083351068
+      ],
+      [
+        20.1247730889707,
+        16.985909679280724
+      ],
+      [
+        16.636148068690748,
+        16.985909679280724
+      ]
+    ],
+    "mountHoleCentresPixelsManual": [
+      [
+        49,
+        89
+      ],
+      [
+        528,
+        89
+      ],
+      [
+        49,
+        470
+      ],
+      [
+        528,
+        470
+      ]
+    ],
+    "mountHoleCentresXYmm": [
+      [
+        18.49674807950672,
+        14.769814435502429
+      ],
+      [
+        -18.63772713636208,
+        14.769814435502429
+      ],
+      [
+        18.49674807950672,
+        -15.384910131623652
+      ],
+      [
+        -18.63772713636208,
+        -15.384910131623652
+      ]
+    ],
+    "uncertainty": {
+      "goldMaskBoundaryPx": 1.5,
+      "manualEdgePx": 3,
+      "mountCentrePx": 1.5,
+      "absoluteRegistrationMm": 0.7,
+      "mountCoincidenceAcrossCoreAndBase": "Assumed matching4assembly holes for photo registration; not manufacturer assemblyCAD."
+    },
+    "invariants": "PadIDs remain geometry-order IDs, no GPIO/function/pin1 binding; source-photo imageleft is model+X for rearface."
+  },
+  "actualPadCount": 7,
+  "actualFaceCornerSamples": 28,
   "carrier": "pcb-base",
-  "anchorPositionMm": [
-    0,
-    -12,
-    -0.58
-  ],
-  "normal": [
-    0,
-    0,
-    -1
-  ],
-  "samples": 28,
-  "sampleAudit": [
-    {
-      "part": "rear-pad-0",
-      "worldMm": [
-        -8.669999952316285,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+  "anchorBefore": {
+    "id": "back-pads",
+    "type": "test-pads",
+    "parentPart": "pcb-base",
+    "positionMm": [
+      0,
+      -12,
+      -0.58
+    ],
+    "normal": [
+      0,
+      0,
+      -1
+    ],
+    "tangent": [
+      -1,
+      0,
+      0
+    ],
+    "sourceIds": [
+      "back",
+      "base-back",
+      "guide-v12"
+    ],
+    "basis": "photo-estimated-pad-row",
+    "allowConnections": false,
+    "notes": "Anchor is exposed rear face center of seven existing pads, at assembled Z=-5.48. Pad pitch, shape and row placement remain photo estimates; no pogo mating part, stop or electrical ordering is inferred. Explicit28 rendered rear-pad exposed-face corners, pcb-base-local millimetres. Existing source-estimated pad dimensions/normal/permissions unchanged; not pogo/pin1/mating certification.",
+    "mouthViewSamplesMm": [
+      [
         -8.669999952316285,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-0",
-      "worldMm": [
-        -8.669999952316285,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -8.669999952316285,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-0",
-      "worldMm": [
-        -6.570000047683716,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -6.570000047683716,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-0",
-      "worldMm": [
-        -6.570000047683716,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -6.570000047683716,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-1",
-      "worldMm": [
-        -6.129999952316284,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -6.129999952316284,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-1",
-      "worldMm": [
-        -6.129999952316284,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -6.129999952316284,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-1",
-      "worldMm": [
-        -4.030000047683716,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -4.030000047683716,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-1",
-      "worldMm": [
-        -4.030000047683716,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -4.030000047683716,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-2",
-      "worldMm": [
-        -3.589999952316284,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -3.589999952316284,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-2",
-      "worldMm": [
-        -3.589999952316284,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -3.589999952316284,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-2",
-      "worldMm": [
-        -1.4900000476837159,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -1.4900000476837159,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-2",
-      "worldMm": [
-        -1.4900000476837159,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -1.4900000476837159,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-3",
-      "worldMm": [
-        -1.0499999523162842,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -1.0499999523162842,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-3",
-      "worldMm": [
-        -1.0499999523162842,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         -1.0499999523162842,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-3",
-      "worldMm": [
-        1.0499999523162842,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         1.0499999523162842,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-3",
-      "worldMm": [
-        1.0499999523162842,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         1.0499999523162842,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-4",
-      "worldMm": [
-        1.4900000476837159,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         1.4900000476837159,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-4",
-      "worldMm": [
-        1.4900000476837159,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         1.4900000476837159,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-4",
-      "worldMm": [
-        3.589999952316284,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         3.589999952316284,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-4",
-      "worldMm": [
-        3.589999952316284,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         3.589999952316284,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-5",
-      "worldMm": [
-        4.030000047683716,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         4.030000047683716,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-5",
-      "worldMm": [
-        4.030000047683716,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         4.030000047683716,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-5",
-      "worldMm": [
-        6.129999952316284,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         6.129999952316284,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-5",
-      "worldMm": [
-        6.129999952316284,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         6.129999952316284,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-6",
-      "worldMm": [
-        6.570000047683716,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         6.570000047683716,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-6",
-      "worldMm": [
-        6.570000047683716,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         6.570000047683716,
         -10.600000023841858,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-6",
-      "worldMm": [
-        8.669999952316285,
-        -13.399999976158142,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         8.669999952316285,
         -13.399999976158142,
         -0.5799999991059304
       ],
-      "normal": [
-        0,
-        0,
-        -1
-      ]
-    },
-    {
-      "part": "rear-pad-6",
-      "worldMm": [
-        8.669999952316285,
-        -10.600000023841858,
-        -5.479999999105931
-      ],
-      "carrierLocalMm": [
+      [
         8.669999952316285,
         -10.600000023841858,
         -0.5799999991059304
-      ],
-      "normal": [
-        0,
-        0,
-        -1
       ]
+    ]
+  },
+  "anchorAfter": {
+    "id": "back-pads",
+    "type": "test-pads",
+    "parentPart": "pcb-base",
+    "positionMm": [
+      -0.07048952842768053,
+      -15.226617614210918,
+      -0.58
+    ],
+    "normal": [
+      0,
+      0,
+      -1
+    ],
+    "tangent": [
+      -1,
+      0,
+      0
+    ],
+    "sourceIds": [
+      "back",
+      "base-back",
+      "guide-v12"
+    ],
+    "basis": "photo-grid-conditional-XY-and-existing-nominal-Z",
+    "allowConnections": false,
+    "notes": "Seven source-visible goldpad bboxes,28 exact rendered face corners in pcb-base-local frame; XY conditionally registered from guide2.54mm same-plane soldergrid, not manufacturerPCB CAD. Z/thickness inherited nominal geometry. Stablegroupport and logicalpin array unchanged; no individual pinorder/pogo mating/electrical permission.",
+    "mouthViewSamplesMm": [
+      [
+        -9.877402092514487,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        -9.877402092514487,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        -6.931452061233969,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        -6.931452061233969,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        -6.311252075823008,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        -6.311252075823008,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        -4.295602041872202,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        -4.295602041872202,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        -3.675402060500379,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        -3.675402060500379,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        -1.6597520265495733,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        -1.6597520265495733,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        -1.03955204517775,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        -1.03955204517775,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        0.9760979887730558,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        0.9760979887730558,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        1.5187729696942136,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        1.5187729696942136,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        3.5344230036450193,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        3.5344230036450193,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        4.154622985016842,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        4.154622985016842,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        6.170273018967648,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        6.170273018967648,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        6.790473004378608,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        6.790473004378608,
+        -14.197716275633647,
+        -0.5799999991059304
+      ],
+      [
+        9.736423035659126,
+        -16.255518952788186,
+        -0.5799999991059304
+      ],
+      [
+        9.736423035659126,
+        -14.197716275633647,
+        -0.5799999991059304
+      ]
+    ]
+  },
+  "padRegistration": [
+    {
+      "id": "rear-pad-0",
+      "before": {
+        "id": "rear-pad-0",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.1,
+            2.8,
+            0.08
+          ],
+          "centerMm": [
+            -7.62,
+            -12,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+      },
+      "after": {
+        "id": "rear-pad-0",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.9459500171252913,
+            2.0578027263655594,
+            0.08
+          ],
+          "centerMm": [
+            -8.404427076874228,
+            -15.226617614210918,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back",
+          "base-back",
+          "guide-v12"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Source-base-back gold-mask bbox registered with independently measured2.54mm soldergrid axes; image rear-view reverses X. Existing nominalZ/thickness retained. Stable geometry index is not a GPIO/pin1 mapping."
+      },
+      "sourcePixelGoldBBox": [
+        377,
+        455,
+        415,
+        481
+      ]
+    },
+    {
+      "id": "rear-pad-1",
+      "before": {
+        "id": "rear-pad-1",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.1,
+            2.8,
+            0.08
+          ],
+          "centerMm": [
+            -5.08,
+            -12,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+      },
+      "after": {
+        "id": "rear-pad-1",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.0156500117173044,
+            2.0578027263655594,
+            0.08
+          ],
+          "centerMm": [
+            -5.303427058847605,
+            -15.226617614210918,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back",
+          "base-back",
+          "guide-v12"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Source-base-back gold-mask bbox registered with independently measured2.54mm soldergrid axes; image rear-view reverses X. Existing nominalZ/thickness retained. Stable geometry index is not a GPIO/pin1 mapping."
+      },
+      "sourcePixelGoldBBox": [
+        343,
+        455,
+        369,
+        481
+      ]
+    },
+    {
+      "id": "rear-pad-2",
+      "before": {
+        "id": "rear-pad-2",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.1,
+            2.8,
+            0.08
+          ],
+          "centerMm": [
+            -2.54,
+            -12,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+      },
+      "after": {
+        "id": "rear-pad-2",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.0156500117173044,
+            2.0578027263655594,
+            0.08
+          ],
+          "centerMm": [
+            -2.667577043524976,
+            -15.226617614210918,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back",
+          "base-back",
+          "guide-v12"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Source-base-back gold-mask bbox registered with independently measured2.54mm soldergrid axes; image rear-view reverses X. Existing nominalZ/thickness retained. Stable geometry index is not a GPIO/pin1 mapping."
+      },
+      "sourcePixelGoldBBox": [
+        309,
+        455,
+        335,
+        481
+      ]
+    },
+    {
+      "id": "rear-pad-3",
+      "before": {
+        "id": "rear-pad-3",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.1,
+            2.8,
+            0.08
+          ],
+          "centerMm": [
+            0,
+            -12,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+      },
+      "after": {
+        "id": "rear-pad-3",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.0156500117173044,
+            2.0578027263655594,
+            0.08
+          ],
+          "centerMm": [
+            -0.03172702820234708,
+            -15.226617614210918,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back",
+          "base-back",
+          "guide-v12"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Source-base-back gold-mask bbox registered with independently measured2.54mm soldergrid axes; image rear-view reverses X. Existing nominalZ/thickness retained. Stable geometry index is not a GPIO/pin1 mapping."
+      },
+      "sourcePixelGoldBBox": [
+        275,
+        455,
+        301,
+        481
+      ]
+    },
+    {
+      "id": "rear-pad-4",
+      "before": {
+        "id": "rear-pad-4",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.1,
+            2.8,
+            0.08
+          ],
+          "centerMm": [
+            2.54,
+            -12,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+      },
+      "after": {
+        "id": "rear-pad-4",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.0156500117173044,
+            2.0578027263655594,
+            0.08
+          ],
+          "centerMm": [
+            2.5265979866696164,
+            -15.226617614210918,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back",
+          "base-back",
+          "guide-v12"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Source-base-back gold-mask bbox registered with independently measured2.54mm soldergrid axes; image rear-view reverses X. Existing nominalZ/thickness retained. Stable geometry index is not a GPIO/pin1 mapping."
+      },
+      "sourcePixelGoldBBox": [
+        242,
+        455,
+        268,
+        481
+      ]
+    },
+    {
+      "id": "rear-pad-5",
+      "before": {
+        "id": "rear-pad-5",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.1,
+            2.8,
+            0.08
+          ],
+          "centerMm": [
+            5.08,
+            -12,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+      },
+      "after": {
+        "id": "rear-pad-5",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.0156500117173044,
+            2.0578027263655594,
+            0.08
+          ],
+          "centerMm": [
+            5.162448001992245,
+            -15.226617614210918,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back",
+          "base-back",
+          "guide-v12"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Source-base-back gold-mask bbox registered with independently measured2.54mm soldergrid axes; image rear-view reverses X. Existing nominalZ/thickness retained. Stable geometry index is not a GPIO/pin1 mapping."
+      },
+      "sourcePixelGoldBBox": [
+        208,
+        455,
+        234,
+        481
+      ]
+    },
+    {
+      "id": "rear-pad-6",
+      "before": {
+        "id": "rear-pad-6",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.1,
+            2.8,
+            0.08
+          ],
+          "centerMm": [
+            7.62,
+            -12,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Seven pads visible in V1.2 back photo; exact pitch/size estimated, not connector fit evidence."
+      },
+      "after": {
+        "id": "rear-pad-6",
+        "kind": "box",
+        "geometry": {
+          "sizeMm": [
+            2.9459500171252913,
+            2.0578027263655594,
+            0.08
+          ],
+          "centerMm": [
+            8.263448020018867,
+            -15.226617614210918,
+            -5.44
+          ]
+        },
+        "color": "#c5a65b",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back",
+          "base-back",
+          "guide-v12"
+        ],
+        "material": {
+          "metalness": 0.6,
+          "roughness": 0.45
+        },
+        "notes": "Source-base-back gold-mask bbox registered with independently measured2.54mm soldergrid axes; image rear-view reverses X. Existing nominalZ/thickness retained. Stable geometry index is not a GPIO/pin1 mapping."
+      },
+      "sourcePixelGoldBBox": [
+        162,
+        455,
+        200,
+        481
+      ]
+    },
+    {
+      "id": "rear-pad-labels",
+      "before": {
+        "id": "rear-pad-labels",
+        "kind": "label",
+        "geometry": {
+          "sizeMm": [
+            23,
+            2.8
+          ],
+          "centerMm": [
+            0,
+            -15,
+            -5.415
+          ],
+          "rotation": [
+            0,
+            3.141592653589793,
+            0
+          ]
+        },
+        "color": "#d8ddd4",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "isometric",
+          "front",
+          "back"
+        ],
+        "texture": "rear-pad-labels.svg",
+        "notes": "Back-view labels; see official electrical pin table, not this display text, for wiring."
+      },
+      "after": {
+        "id": "rear-pad-labels",
+        "kind": "label",
+        "geometry": {
+          "sizeMm": [
+            20.4,
+            1.6
+          ],
+          "centerMm": [
+            -0.06495202839549005,
+            -17.284420340576474,
+            -5.415
+          ],
+          "rotation": [
+            0,
+            3.141592653589793,
+            0
+          ]
+        },
+        "color": "#d8ddd4",
+        "basis": "image-measurement",
+        "sourceIds": [
+          "base-back",
+          "guide-v12"
+        ],
+        "texture": "v12-baseboard-pad-labels.svg",
+        "notes": "Same manufacturer labelwords/texture, re-registered to corrected source-photo sevenpadrow; no individualgeometry-ID/electrical-pin binding inferred."
+      }
     }
   ],
-  "basis": "Exact current float32 rendered BoxGeometry face corners of the7 existing source-photo-estimated pads. Not inset or moved for camera/HUD clearance.",
-  "otherGroups": "USB9/header100+100 navigation-core samples unchanged. HUD may independently project actual connector-visual bbox as conservative display envelope; never redefine navigation points as apertureperimeter.",
-  "noSourceGeometryOrPermissionChange": true
+  "limits": "Conditional same-plane2.54mm photo scale; not boardCAD. No stableID/pin1/electrical/input permission migration. NominalZ/thickness unchanged."
 }

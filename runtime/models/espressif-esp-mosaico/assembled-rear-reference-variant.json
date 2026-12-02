@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "status": "reference-variant-only-not-applied-to-V1.2-default",
+  "id": "assembled-rear-artwork-unmarked-revision",
+  "sourceIds": [
+    "back"
+  ],
+  "beforeModelSha256": "e8e10eae564b07068070fc5094e216776ebc4a8e3786bde03b8255c8a2201d47",
+  "revision": "Unmarked assembledphoto; cannot assert samebareBaseBoardrevision/finish.",
+  "parts": [
+    {
+      "id": "rear-brand",
+      "kind": "label",
+      "geometry": {
+        "sizeMm": [
+          21.6,
+          6.2
+        ],
+        "centerMm": [
+          0.3,
+          16.2,
+          -5.415
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      },
+      "color": "#c5cbc5",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "back",
+        "guide-v12"
+      ],
+      "texture": "rear-brand-print.png",
+      "notes": "Small transparent white/red source-ink extraction rectified from exact-SKU official assembled back, not a full PCB photograph or opaque paper. Corrected source-calibrated footprint21.6x6.2/center[.3,16.2]; no hidden board layout inferred; ±.5mm planar registration estimate using original nominal screw grid. Manufacturer logo/wordmark retains original rights."
+    },
+    {
+      "id": "rear-pad-labels",
+      "kind": "label",
+      "geometry": {
+        "sizeMm": [
+          23,
+          2.8
+        ],
+        "centerMm": [
+          0,
+          -15,
+          -5.415
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      },
+      "color": "#d8ddd4",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "isometric",
+        "front",
+        "back"
+      ],
+      "texture": "rear-pad-labels.svg",
+      "notes": "Back-view labels; see official electrical pin table, not this display text, for wiring."
+    },
+    {
+      "id": "rear-qr-sample",
+      "kind": "label",
+      "texture": "rear-qr-sample.png",
+      "geometry": {
+        "sizeMm": [
+          9.4,
+          10
+        ],
+        "centerMm": [
+          -0.4,
+          0.2,
+          -5.415
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "back"
+      ],
+      "notes": "Manufacturer photo sample QR printing appearance only. Reprojected small ink-only region on existing visible rear support; not this emulator device identity/serial, authentication, certification, scan action or service binding. QR contents deliberately not decoded or published as text. ±.5mm footprint/registration estimate; underlying metal pads/screws/PCB are untouched."
+    }
+  ],
+  "artifactSha256": {
+    "rear-brand-print.png": "93759e774fee6ab7a8472ab5694d98d1e13b95d67b399140aa3e05e87857a628",
+    "rear-qr-sample.png": "b0dcfee0ebc60cc127f88b312dcdf584659ccb6f8496b0372116fe5d922d919a",
+    "rear-pad-labels.svg": "4915aa99fdab03a7f37680447c9fe4ef21921891d7d71212067a25093994e2ee",
+    "PRINT-SOURCES.txt": "073ea2dac2e85f8c13ae95694f8529e66e03264597e07e03b8cbb8c9344957b2"
+  },
+  "notes": "Do not merge these duplicateIDs withthedefaultmodel. Oldsourcebytes andcurrent43model stayimmutable; no uniqueidentity/QRauthorization inferred."
+}

@@ -48,6 +48,11 @@
       "path": "shared/model-owners.json",
       "sha256": "310e1675c6234dccc2483feb9d15fba65e7839064392703e31ea8f89f779adc6",
       "bytes": 142
+    },
+    {
+      "path": "shared/source-archives-round07-final47.json",
+      "sha256": "1f8384e2a81e442e522ce5a76520ef3f12caf30d718b6d0a8e0ba34f4f2a50e3",
+      "bytes": 8335
     }
   ]
 }

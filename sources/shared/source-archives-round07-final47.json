@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "kind": "full-source-archive-alias-registry",
+  "scope": "Exact source receipt and stored body ownership. Historical fetch timestamps preserved; no new fetch, runtime authority or hardware completion claim.",
+  "aliases": [
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-coreboard-back.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-coreboard-back.png",
+      "archiveName": "esp-mosaico-v1.2-coreboard-back.png",
+      "fetchedAt": "2026-12-02T00:54:13.618102Z",
+      "sha256": "387be44a52a41b598084785afc67972f36b0c6b2ae1d520f5124eb8387349ac9",
+      "bytes": 531165,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "image/png",
+      "title": "esp-mosaico-v1.2-coreboard-back.png",
+      "notes": "Pinned same manufacturerV1.2 guide commit. Retained private review input; no photo redistribution license or manufacturing dimensions inferred.",
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/38/387be44a52a41b598084785afc67972f36b0c6b2ae1d520f5124eb8387349ac9.png"
+      },
+      "sourceId": "core-back"
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-baseboard-front.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-baseboard-front.png",
+      "archiveName": "esp-mosaico-v1.2-baseboard-front.png",
+      "fetchedAt": "2026-12-02T00:54:14.220169Z",
+      "sha256": "30c08bace0355cc6153e91133a70ceeed04ce7811898f27d7677dd0eeed1594f",
+      "bytes": 510844,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "image/png",
+      "title": "esp-mosaico-v1.2-baseboard-front.png",
+      "notes": "Pinned same manufacturerV1.2 guide commit. Retained private review input; no photo redistribution license or manufacturing dimensions inferred.",
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/30/30c08bace0355cc6153e91133a70ceeed04ce7811898f27d7677dd0eeed1594f.png"
+      },
+      "sourceId": "base-front"
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-coreboard-front.png",
+      "archiveName": "core-front.png",
+      "fetchedAt": "2026-11-14T08:10:08Z",
+      "sha256": "6671b400a8544daebf323ad20d9c683c860e9c36ba2ad4009d56975ffa39c21c",
+      "bytes": 581723,
+      "status": "ACTUAL_ARCHIVE_BYTES_MATCH_OLD_RECEIPT",
+      "historicalTimestampLexemesIfDifferent": null,
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/66/6671b400a8544daebf323ad20d9c683c860e9c36ba2ad4009d56975ffa39c21c.png"
+      },
+      "sourceId": "core-front"
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-baseboard-back.png",
+      "archiveName": "base-back.png",
+      "fetchedAt": "2026-11-14T08:10:09Z",
+      "sha256": "81b49b144266d33106b2139573f4e20de3b8eebb38ab34284b50a3be575b8d6f",
+      "bytes": 418320,
+      "status": "ACTUAL_ARCHIVE_BYTES_MATCH_OLD_RECEIPT",
+      "historicalTimestampLexemesIfDifferent": null,
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/81/81b49b144266d33106b2139573f4e20de3b8eebb38ab34284b50a3be575b8d6f.png"
+      },
+      "sourceId": "base-back"
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-front.png",
+      "archiveName": "front.png",
+      "fetchedAt": "2026-11-14T08:10:06Z",
+      "sha256": "9b6a7c64c534dfd3092a4913e1b6bf3fe6b911d9c021b93cf1334ff3a94a7226",
+      "bytes": 261957,
+      "status": "ACTUAL_ARCHIVE_BYTES_MATCH_OLD_RECEIPT",
+      "historicalTimestampLexemesIfDifferent": null,
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/9b/9b6a7c64c534dfd3092a4913e1b6bf3fe6b911d9c021b93cf1334ff3a94a7226.png"
+      },
+      "sourceId": "front"
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/_static/esp-mosaico/esp-mosaico-v1.2-back.png",
+      "archiveName": "back.png",
+      "fetchedAt": "2026-11-14T08:10:07Z",
+      "sha256": "44a5b22579d7c8b31fc5f5571859e3a86e881f5fc678341d851198853c7beb8e",
+      "bytes": 354874,
+      "status": "ACTUAL_ARCHIVE_BYTES_MATCH_OLD_RECEIPT",
+      "historicalTimestampLexemesIfDifferent": null,
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/44/44a5b22579d7c8b31fc5f5571859e3a86e881f5fc678341d851198853c7beb8e.png"
+      },
+      "sourceId": "back"
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://raw.githubusercontent.com/espressif/esp-dev-kits/1b4c83bcd8662b8339d5b975a088407ed6a09e7c/docs/en/esp-mosaico/user_guide.rst",
+      "archiveName": "guide-v12.rst",
+      "fetchedAt": "2026-11-14T08:10:06Z",
+      "sha256": "d06a2179c2f071d106eaec8d440274fccc71aa51d011767a05526a98bf7f8213",
+      "bytes": 28306,
+      "status": "ACTUAL_ARCHIVE_BYTES_MATCH_OLD_RECEIPT",
+      "historicalTimestampLexemesIfDifferent": null,
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/d0/d06a2179c2f071d106eaec8d440274fccc71aa51d011767a05526a98bf7f8213.rst"
+      },
+      "sourceId": "guide-v12"
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://mosaico.ai/api/v1/files/attachments/1/9734120a8783.3mf",
+      "archiveName": "ESP-MOSAICO.3mf",
+      "fetchedAt": "2026-11-14T16:03:31Z",
+      "sha256": "aa84074593344c37684cc2f36c58b5698ed5b695246e701ff05e49d325c176b3",
+      "bytes": 17727347,
+      "status": "ACTUAL_ARCHIVE_BYTES_MATCH_OLD_RECEIPT",
+      "historicalTimestampLexemesIfDifferent": {
+        "modelBeforeAndAfter": "2026-11-14T16:03:31.087704+00:00",
+        "knowledgeBeforeAndAfter": "2026-11-14T16:03:31Z",
+        "preservedExistingHistoricalDifference": true,
+        "notRewrittenOrClaimedSameExactFetchInstant": true
+      },
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/aa/aa84074593344c37684cc2f36c58b5698ed5b695246e701ff05e49d325c176b3.3mf"
+      },
+      "sourceId": "official-enclosure-3mf"
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://dl.espressif.com/AE/Mosaico/SCH_SCH_ESP-Mosaico_CoreBoard_V1_2_1_2026-09-24.pdf",
+      "archiveName": "schematic-core.pdf",
+      "fetchedAt": "2026-11-14T08:10:11Z",
+      "sha256": "49b671f6d7d120f9dd3d165003e47382c9409fdc3d1584156df98c3ef5500e3b",
+      "bytes": 845632,
+      "status": "ACTUAL_ARCHIVE_BYTES_MATCH_OLD_RECEIPT",
+      "historicalTimestampLexemesIfDifferent": null,
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/49/49b671f6d7d120f9dd3d165003e47382c9409fdc3d1584156df98c3ef5500e3b.pdf"
+      },
+      "sourceId": "schematic-core"
+    },
+    {
+      "productId": "espressif-esp-mosaico",
+      "url": "https://dl.espressif.com/AE/Mosaico/SCH_SCH_ESP-Mosaico_BaseBoard_A_V1_2_1_2026-09-24.pdf",
+      "archiveName": "schematic-base.pdf",
+      "fetchedAt": "2026-11-14T08:10:11Z",
+      "sha256": "5ee0ca2740d204199af46ca234d9e11539700829e27ed1031b6d5e1ee82de71a",
+      "bytes": 351756,
+      "status": "ACTUAL_ARCHIVE_BYTES_MATCH_OLD_RECEIPT",
+      "historicalTimestampLexemesIfDifferent": null,
+      "storage": {
+        "module": "espressif-sources",
+        "path": "objects/5e/5ee0ca2740d204199af46ca234d9e11539700829e27ed1031b6d5e1ee82de71a.pdf"
+      },
+      "sourceId": "schematic-base"
+    }
+  ]
+}
